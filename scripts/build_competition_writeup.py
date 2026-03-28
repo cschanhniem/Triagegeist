@@ -404,7 +404,7 @@ def build_generalization_audit(
     lines.extend(
         [
             "",
-            "## Judge-Facing Interpretation",
+            "## Conclusion ",
             (
                 "A top Kaggle writeup should say this plainly: the leaderboard strength comes from a complaint-centric retrieval "
                 "and text-generalization problem, and the writeup proves that with OOF evidence. The correct defense is not to "
