@@ -1,0 +1,13 @@
+blend_group,feature_name,coefficient,rule
+exact_high_confidence,complaint_memory,0.92,"source=exact, support_count>=2, confidence>=0.98"
+exact_high_confidence,char_tfidf,0.05,
+exact_high_confidence,word_tfidf,0.02,
+exact_high_confidence,catboost,0.01,
+lookup_supported,complaint_memory,0.7,"source in (exact, base), support_count>=2, confidence>=0.95"
+lookup_supported,char_tfidf,0.18,
+lookup_supported,word_tfidf,0.08,
+lookup_supported,catboost,0.04,
+fallback,complaint_memory,0.15,otherwise
+fallback,char_tfidf,0.55,
+fallback,word_tfidf,0.2,
+fallback,catboost,0.1,

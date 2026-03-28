@@ -1,0 +1,54 @@
+{
+  "complaint_memory": {
+    "quadratic_weighted_kappa": 0.997895234692189,
+    "linear_weighted_kappa": 0.9977295610289996,
+    "macro_f1": 0.9952663784819709,
+    "weighted_f1": 0.9983722904647774,
+    "accuracy": 0.9983875,
+    "adjacent_accuracy": 0.999025,
+    "urgent_recall": 0.995318408258808,
+    "urgent_precision": 1.0,
+    "undertriage_rate": 0.0016125,
+    "overtriage_rate": 0.0,
+    "mean_absolute_error": 0.0025875
+  },
+  "catboost": {
+    "quadratic_weighted_kappa": 0.9998035807209442,
+    "linear_weighted_kappa": 0.9996277856928253,
+    "macro_f1": 0.9992445151487225,
+    "weighted_f1": 0.9995751011826222,
+    "accuracy": 0.999575,
+    "adjacent_accuracy": 1.0,
+    "urgent_recall": 1.0,
+    "urgent_precision": 1.0,
+    "undertriage_rate": 0.00025,
+    "overtriage_rate": 0.000175,
+    "mean_absolute_error": 0.000425
+  },
+  "word_tfidf": {
+    "quadratic_weighted_kappa": 0.9991121074652923,
+    "linear_weighted_kappa": 0.9983156796781038,
+    "macro_f1": 0.9941459039096407,
+    "weighted_f1": 0.9980865484088427,
+    "accuracy": 0.998075,
+    "adjacent_accuracy": 1.0,
+    "urgent_recall": 1.0,
+    "urgent_precision": 1.0,
+    "undertriage_rate": 0.0003125,
+    "overtriage_rate": 0.0016125,
+    "mean_absolute_error": 0.001925
+  },
+  "char_tfidf": {
+    "quadratic_weighted_kappa": 0.9990662188777513,
+    "linear_weighted_kappa": 0.9982283963048432,
+    "macro_f1": 0.9938503037616133,
+    "weighted_f1": 0.9979885152779651,
+    "accuracy": 0.997975,
+    "adjacent_accuracy": 1.0,
+    "urgent_recall": 1.0,
+    "urgent_precision": 1.0,
+    "undertriage_rate": 0.0002875,
+    "overtriage_rate": 0.0017375,
+    "mean_absolute_error": 0.002025
+  }
+}

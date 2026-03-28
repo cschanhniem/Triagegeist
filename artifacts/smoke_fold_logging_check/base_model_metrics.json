@@ -1,0 +1,54 @@
+{
+  "complaint_memory": {
+    "quadratic_weighted_kappa": 0.411942590449657,
+    "linear_weighted_kappa": 0.3717299570734993,
+    "macro_f1": 0.45199773774016033,
+    "weighted_f1": 0.5338463596511731,
+    "accuracy": 0.5694618272841051,
+    "adjacent_accuracy": 0.8635794743429287,
+    "urgent_recall": 0.19879518072289157,
+    "urgent_precision": 1.0,
+    "undertriage_rate": 0.16645807259073842,
+    "overtriage_rate": 0.2640801001251564,
+    "mean_absolute_error": 0.5669586983729662
+  },
+  "catboost": {
+    "quadratic_weighted_kappa": 0.9080063818208213,
+    "linear_weighted_kappa": 0.831342545747713,
+    "macro_f1": 0.812471100427785,
+    "weighted_f1": 0.8085658251008822,
+    "accuracy": 0.8097622027534418,
+    "adjacent_accuracy": 0.9962453066332916,
+    "urgent_recall": 0.9518072289156626,
+    "urgent_precision": 0.9753086419753086,
+    "undertriage_rate": 0.10763454317897372,
+    "overtriage_rate": 0.08260325406758448,
+    "mean_absolute_error": 0.1939924906132666
+  },
+  "word_tfidf": {
+    "quadratic_weighted_kappa": 0.6819912217017811,
+    "linear_weighted_kappa": 0.6578466947643625,
+    "macro_f1": 0.6454192507457781,
+    "weighted_f1": 0.7332919544425266,
+    "accuracy": 0.7158948685857321,
+    "adjacent_accuracy": 0.8973717146433041,
+    "urgent_recall": 0.8072289156626506,
+    "urgent_precision": 0.6118721461187214,
+    "undertriage_rate": 0.10137672090112641,
+    "overtriage_rate": 0.18272841051314143,
+    "mean_absolute_error": 0.42803504380475593
+  },
+  "char_tfidf": {
+    "quadratic_weighted_kappa": 0.7849822373297212,
+    "linear_weighted_kappa": 0.7650046077527891,
+    "macro_f1": 0.7355408294078769,
+    "weighted_f1": 0.8016428757387922,
+    "accuracy": 0.804755944931164,
+    "adjacent_accuracy": 0.9524405506883604,
+    "urgent_recall": 0.7228915662650602,
+    "urgent_precision": 0.7792207792207793,
+    "undertriage_rate": 0.0951188986232791,
+    "overtriage_rate": 0.10012515644555695,
+    "mean_absolute_error": 0.26282853566958697
+  }
+}

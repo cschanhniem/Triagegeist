@@ -1,0 +1,11 @@
+{
+  "train_unique_exact_complaints": 4949,
+  "test_unique_exact_complaints": 4412,
+  "test_unseen_exact_rows": 39,
+  "test_unseen_exact_rate": 0.00195,
+  "test_unseen_base_rows": 9,
+  "test_unseen_base_rate": 0.00045,
+  "test_unseen_family_rows": 0,
+  "test_unseen_family_rate": 0.0,
+  "train_deterministic_exact_row_coverage": 0.9970375
+}

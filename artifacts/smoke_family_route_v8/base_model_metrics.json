@@ -1,0 +1,67 @@
+{
+  "complaint_memory": {
+    "quadratic_weighted_kappa": 0.7836961025982575,
+    "linear_weighted_kappa": 0.7568400315539937,
+    "macro_f1": 0.7691918959404501,
+    "weighted_f1": 0.8200075665782328,
+    "accuracy": 0.8202,
+    "adjacent_accuracy": 0.9298,
+    "urgent_recall": 0.6464937560038425,
+    "urgent_precision": 1.0,
+    "undertriage_rate": 0.0738,
+    "overtriage_rate": 0.106,
+    "mean_absolute_error": 0.25
+  },
+  "family_memory": {
+    "quadratic_weighted_kappa": 0.9774426746980136,
+    "linear_weighted_kappa": 0.9752695300968751,
+    "macro_f1": 0.9582801880451708,
+    "weighted_f1": 0.9811537109150502,
+    "accuracy": 0.982,
+    "adjacent_accuracy": 0.9902,
+    "urgent_recall": 0.94716618635927,
+    "urgent_precision": 1.0,
+    "undertriage_rate": 0.0148,
+    "overtriage_rate": 0.0032,
+    "mean_absolute_error": 0.0278
+  },
+  "catboost": {
+    "quadratic_weighted_kappa": 0.9977798378415761,
+    "linear_weighted_kappa": 0.9957938819910501,
+    "macro_f1": 0.9945495448577955,
+    "weighted_f1": 0.9951991278897556,
+    "accuracy": 0.9952,
+    "adjacent_accuracy": 1.0,
+    "urgent_recall": 1.0,
+    "urgent_precision": 1.0,
+    "undertriage_rate": 0.001,
+    "overtriage_rate": 0.0038,
+    "mean_absolute_error": 0.0048
+  },
+  "word_tfidf": {
+    "quadratic_weighted_kappa": 0.9763557492373426,
+    "linear_weighted_kappa": 0.9799474905691641,
+    "macro_f1": 0.9623342596514244,
+    "weighted_f1": 0.9863103134628933,
+    "accuracy": 0.9864,
+    "adjacent_accuracy": 0.9944,
+    "urgent_recall": 0.9740634005763689,
+    "urgent_precision": 0.9941176470588236,
+    "undertriage_rate": 0.0076,
+    "overtriage_rate": 0.006,
+    "mean_absolute_error": 0.0228
+  },
+  "char_tfidf": {
+    "quadratic_weighted_kappa": 0.9893124837921493,
+    "linear_weighted_kappa": 0.9868239870896155,
+    "macro_f1": 0.9647829195335577,
+    "weighted_f1": 0.9876980784999756,
+    "accuracy": 0.9878,
+    "adjacent_accuracy": 0.9982,
+    "urgent_recall": 0.9913544668587896,
+    "urgent_precision": 1.0,
+    "undertriage_rate": 0.0062,
+    "overtriage_rate": 0.006,
+    "mean_absolute_error": 0.015
+  }
+}

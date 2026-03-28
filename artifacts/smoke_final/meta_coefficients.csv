@@ -1,0 +1,8 @@
+blend_group,feature_name,coefficient,rule
+global,complaint_memory,0.3,selected from discrete blend search; argmax_qwk=0.957104; threshold_qwk=0.933878
+global,catboost,0.3,selected from discrete blend search; argmax_qwk=0.957104; threshold_qwk=0.933878
+global,word_tfidf,0.0,selected from discrete blend search; argmax_qwk=0.957104; threshold_qwk=0.933878
+global,char_tfidf,0.4,selected from discrete blend search; argmax_qwk=0.957104; threshold_qwk=0.933878
+global,thresholds,1.5437478923596646,"1.543748,2.787050,3.366591,4.049406"
+prediction_strategy,argmax,0.9571036376115305,selected over threshold strategy; threshold_qwk=0.933878
+test_override,complaint_memory_exact_override_rows,7.0,applied only on test rows with exact complaint lookup support and deterministic training label

@@ -1,0 +1,12 @@
+blend_group,feature_name,coefficient,rule
+global_default,complaint_memory,0.5,default blend before route overrides; train_rows=5000; test_rows=1000; selection_score=0.998512; argmax_qwk=0.998612; undertriage=0.001000; accuracy=0.997600
+global_default,family_memory,0.0,default blend before route overrides; train_rows=5000; test_rows=1000; selection_score=0.998512; argmax_qwk=0.998612; undertriage=0.001000; accuracy=0.997600
+global_default,catboost,0.3,default blend before route overrides; train_rows=5000; test_rows=1000; selection_score=0.998512; argmax_qwk=0.998612; undertriage=0.001000; accuracy=0.997600
+global_default,word_tfidf,0.0,default blend before route overrides; train_rows=5000; test_rows=1000; selection_score=0.998512; argmax_qwk=0.998612; undertriage=0.001000; accuracy=0.997600
+global_default,char_tfidf,0.2,default blend before route overrides; train_rows=5000; test_rows=1000; selection_score=0.998512; argmax_qwk=0.998612; undertriage=0.001000; accuracy=0.997600
+route:exact_deterministic,status,0.0,"used global default; route-specific gain below floor (gain=0.000000, floor=0.000100, train_rows=758, test_rows=381)"
+route:exact_ambiguous,status,0.0,"used global default; insufficient train rows for route-specific search (train_rows=0, test_rows=1, min_rows=200)"
+route:base_supported,status,0.0,"used global default; route-specific gain below floor (gain=0.000000, floor=0.000100, train_rows=1370, test_rows=195)"
+route:global_fallback,status,0.0,"used global default; route-specific gain below floor (gain=0.000000, floor=0.000100, train_rows=2872, test_rows=423)"
+prediction_strategy,argmax,0.9985117013951106,selected over threshold strategy; argmax_qwk=0.998612; argmax_score=0.998512; threshold_qwk=0.985337; threshold_score=0.982657
+test_override,complaint_memory_exact_override_rows,381.0,applied only on test rows with exact complaint lookup support and deterministic training label

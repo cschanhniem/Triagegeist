@@ -1,0 +1,15 @@
+blend_group,feature_name,coefficient,rule
+global_default,complaint_memory,0.05,default blend before route overrides; train_rows=80000; test_rows=20000; selection_score=0.999950; argmax_qwk=0.999954; undertriage=0.000037; accuracy=0.999900
+global_default,catboost,0.6,default blend before route overrides; train_rows=80000; test_rows=20000; selection_score=0.999950; argmax_qwk=0.999954; undertriage=0.000037; accuracy=0.999900
+global_default,word_tfidf,0.1,default blend before route overrides; train_rows=80000; test_rows=20000; selection_score=0.999950; argmax_qwk=0.999954; undertriage=0.000037; accuracy=0.999900
+global_default,char_tfidf,0.25,default blend before route overrides; train_rows=80000; test_rows=20000; selection_score=0.999950; argmax_qwk=0.999954; undertriage=0.000037; accuracy=0.999900
+route:exact_deterministic,status,0.0,"used global default; route-specific gain below floor (gain=0.000000, floor=0.000100, train_rows=77779, test_rows=19776)"
+route:exact_ambiguous,complaint_memory,0.0,applied route-specific blend; global_route_score=0.883274; score_gain=0.013551; train_rows=208; test_rows=76; selection_score=0.896825; argmax_qwk=0.898267; undertriage=0.014423; accuracy=0.966346
+route:exact_ambiguous,catboost,0.75,applied route-specific blend; global_route_score=0.883274; score_gain=0.013551; train_rows=208; test_rows=76; selection_score=0.896825; argmax_qwk=0.898267; undertriage=0.014423; accuracy=0.966346
+route:exact_ambiguous,word_tfidf,0.0,applied route-specific blend; global_route_score=0.883274; score_gain=0.013551; train_rows=208; test_rows=76; selection_score=0.896825; argmax_qwk=0.898267; undertriage=0.014423; accuracy=0.966346
+route:exact_ambiguous,char_tfidf,0.25,applied route-specific blend; global_route_score=0.883274; score_gain=0.013551; train_rows=208; test_rows=76; selection_score=0.896825; argmax_qwk=0.898267; undertriage=0.014423; accuracy=0.966346
+route:base_supported,status,0.0,"used global default; route-specific gain below floor (gain=0.000000, floor=0.000100, train_rows=434, test_rows=30)"
+route:global_fallback,status,0.0,"used global default; route-specific gain below floor (gain=0.000000, floor=0.000100, train_rows=1579, test_rows=118)"
+route:exact_ambiguous_specialist,status,-0.12245096060059701,"used route blend; specialist gain below floor (gain=-0.122451, floor=0.000100, route_score=0.896825, specialist_score=0.774374, train_rows=208, test_rows=76)"
+prediction_strategy,thresholds,0.9999686097278359,selected over argmax strategy; threshold_qwk=0.999971; threshold_score=0.999969; argmax_qwk=0.999960; argmax_score=0.999956
+test_override,complaint_memory_exact_override_rows,19776.0,applied only on test rows with exact complaint lookup support and deterministic training label

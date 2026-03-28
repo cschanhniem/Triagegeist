@@ -1,0 +1,1001 @@
+patient_id,triage_acuity,chief_complaint_raw,predicted_acuity,confidence,margin,needs_manual_review,undertriaged
+TG-4Q1APSM99,1,"ruptured aortic aneurysm presenting as flank pain, worsening with movement",1,0.9335358390561072,0.9118242613049595,0,0
+TG-8AO08GNXE,1,massive transfusion requirement,1,0.9221660317258066,0.8933142143313171,0,0
+TG-0ASWGOHRT,1,"active suicidal attempt ongoing, intermittent",1,0.742323977099422,0.6329899614111212,0,0
+TG-CEJHXO9V5,1,coma of unknown cause with diaphoresis,2,0.5016694808350238,0.1396789216935525,1,1
+TG-HPRB1PAAQ,1,tension pneumothorax with vomiting,1,0.930838194446646,0.9096129232915788,0,0
+TG-D2BHGXDUJ,1,"meningococcal purpura, since yesterday",1,0.9592052565065187,0.9451487922843058,0,0
+TG-0DK81BY4K,1,"severe ovarian torsion with shock, constant",2,0.5062658267062876,0.06409376685796003,1,1
+TG-IC94TNQBH,1,"necrotising fasciitis, since yesterday",1,0.7466259690186994,0.6109687579628978,0,0
+TG-XS8E86IAH,1,"acute mesenteric ischaemia, since yesterday",1,0.7974711013499763,0.6523385338476411,0,0
+TG-CSF497TVM,1,necrotising fasciitis rapid spread with associated nausea,2,0.49315465007843967,0.11554307271263581,1,1
+TG-ERMVESJM5,1,"central retinal artery occlusion, constant",2,0.5002401734185354,0.10957620824280434,1,1
+TG-0EG161T28,1,severe hypoglycaemia unresponsive with rigors,1,0.8129398198021827,0.6851056987288413,0,0
+TG-VJVNT0WFJ,1,"massive lower GI haemorrhage, worsening with movement",2,0.6437392034534974,0.5135222581115138,0,1
+TG-RBV5GMAGU,1,acute mesenteric ischaemia with vomiting,1,0.9183212040939708,0.8798179175627053,0,0
+TG-KTN1QR7YT,1,"acute urinary retention with renal failure, since yesterday",1,0.7699215917629068,0.5896042199026534,0,0
+TG-TTIRJDA1L,1,tension pneumothorax with vomiting,1,0.7083944371859493,0.5296579587954007,0,0
+TG-SK1TLQ023,1,"ruptured aortic aneurysm presenting as flank pain, worsening with movement",2,0.47307816275064973,0.061680554770035145,1,1
+TG-6QREFBU1H,1,excited delirium with fever,1,0.8395949412325034,0.782165219582876,0,0
+TG-MP4QVSKFY,1,"cardiac arrest, constant",2,0.71793589416156,0.6204508469113588,0,1
+TG-EMA58ZML2,1,central retinal artery occlusion with diaphoresis,1,0.8649100907514151,0.8132103071789468,0,0
+TG-XL7LU1VSJ,1,"respiratory arrest, constant",1,0.8706459420341253,0.8164967651533914,0,0
+TG-C3RP1GKYZ,1,penetrating neck trauma,1,0.839857459033661,0.763880658191951,0,0
+TG-IE9JF5FZV,1,priapism with ischaemia in known patient,1,0.8829852260382379,0.8339864783326344,0,0
+TG-ZIN0TWKGN,1,found unconscious mechanism unclear,1,0.8714309277480424,0.8190502004690996,0,0
+TG-3LJ5BVH4E,1,acute mesenteric ischaemia with fever,1,0.5540288224952699,0.20296552981205374,0,0
+TG-55AB2CCN5,1,unknown collapse unresponsive，worsening over hours,2,0.5722344334023812,0.33195621621718174,0,1
+TG-FLU04ZLEW,1,thyroid storm with associated nausea,1,0.855309499871152,0.7798621481453792,0,0
+TG-68YI7CR5D,1,locked-in syndrome signs with vomiting,2,0.5561226122426373,0.27183232553462316,0,1
+TG-I68GH35N4,1,"pelvic fracture haemodynamically unstable, constant",2,0.6040522626390784,0.4101306502892617,0,1
+TG-4LN709YIO,1,massive transfusion requirement with vomiting,1,0.9800695916304809,0.9709192204714869,0,0
+TG-ZEFF63V12,1,"severe cardiogenic shock, since yesterday",2,0.7711892861233673,0.5882859890302239,0,1
+TG-7X8DRR6Z4,1,central retinal artery occlusion，worsening over hours,1,0.8343294437231852,0.7826072117343441,0,0
+TG-OWD2H6NTS,1,severe hypoglycaemia unresponsive，worsening over hours,1,0.8662791905706554,0.7888014083901403,0,0
+TG-HY4EOW0N9,1,ruptured aortic aneurysm presenting as flank pain,1,0.5542649497573352,0.2026126400118502,0,0
+TG-1RJR7TKCP,1,"massive pulmonary embolism, since yesterday",1,0.7459135674385658,0.5791760064020652,0,0
+TG-NO4B6O5LR,1,"diabetic ketoacidosis with obtundation, no prior history of this",1,0.8984850156809457,0.8617737239752882,0,0
+TG-KHEPJE2UV,1,"globe rupture, constant",1,0.8641123717276378,0.8058371833710261,0,0
+TG-83MWPD6LW,1,"thyroid storm, no prior history of this",1,0.953856405399217,0.9374427432501171,0,0
+TG-P7CLD8QH1,1,"fulminant hepatitis, since yesterday",1,0.9124142995610545,0.8708857120484089,0,0
+TG-USCJUXZ3G,1,"traumatic brain injury GCS 3, since yesterday",1,0.6430105479398259,0.4253659543424597,0,0
+TG-RSAKY1H2W,2,severe renal colic with single kidney in known patient,2,0.8892488467749741,0.809040669402143,0,0
+TG-SZ59A5WOH,2,"acute angle closure glaucoma, since yesterday",2,0.6579335338957619,0.4349908096274857,0,0
+TG-8DHXIIVUZ,2,"significant head injury with LOC, for 2 days",2,0.9410712322633052,0.9021110120736142,0,0
+TG-SVXFE0CMX,2,"sudden loss of vision, constant",2,0.7732960207074367,0.629700530244081,0,0
+TG-RZ457BE2E,2,acute adrenal insufficiency with rigors,2,0.8505275149135354,0.7381245684204976,0,0
+TG-B9383W607,2,"aortic dissection suspected, worsening with movement",2,0.9086296877256039,0.8526340711345279,0,0
+TG-YZ869LHWZ,2,obstruction with bilious vomiting with fever,2,0.881475028833448,0.7934042506525738,0,0
+TG-PHQBIBIHG,2,hyperglycaemic crisis with vomiting,2,0.7157288868317518,0.493371675891922,0,0
+TG-KTKODRSE6,2,"bullous pemphigoid acute, since yesterday",2,0.674223132526209,0.39883278942831996,0,0
+TG-S3FI0Z0PU,2,significant blunt thoracic trauma with rigors,2,0.48028573635310573,0.12450507394114202,1,0
+TG-4SH6CXCT9,2,"acute severe psychosis, intermittent",2,0.9675070009957253,0.9452449474463496,0,0
+TG-BVJWPZOEC,2,acute severe asthma with diaphoresis,1,0.5960321156836722,0.24205805149165893,0,0
+TG-JORAPHQWQ,2,"significant head injury with LOC, no prior history of this",2,0.8608115841752189,0.8055691778877504,0,0
+TG-L0952PQRL,2,obstruction with bilious vomiting，worsening over hours,2,0.7586905859171618,0.598854683257324,0,0
+TG-JHLYAFFF4,2,significant head injury with LOC with associated nausea,2,0.880363872785136,0.7833817646416418,0,0
+TG-0NQW82GEA,2,"retinal detachment, for 2 days",2,0.6012257714842327,0.3884793960707573,0,0
+TG-R6YG2NJZ7,2,sepsis with altered mental status with vomiting,2,0.6588042240924388,0.40768018930030014,0,0
+TG-KLAFANB8G,2,severe renal colic with single kidney with rigors,2,0.8992811064899537,0.8215404143803813,0,0
+TG-08GR4EYKZ,2,bacterial meningitis suspected，worsening over hours,2,0.8858754149945596,0.8037867266408515,0,0
+TG-XRGI1T6P0,2,"hyperglycaemic crisis, worsening with movement",2,0.9614159954298986,0.9350947041899251,0,0
+TG-BDAWZ0CP6,2,"high-speed MVA multiple injuries, onset today",2,0.7697224900074895,0.582141197725519,0,0
+TG-VYEK9TLEB,2,bacterial meningitis suspected with associated nausea,2,0.8524837638702708,0.7510512066824254,0,0
+TG-2B1XQJU5F,2,"severe renal colic with single kidney, since yesterday",2,0.9545041457642783,0.9235211326269195,0,0
+TG-ACHX9TC7G,2,"aortic dissection suspected, worsening with movement",2,0.9273577410358623,0.8785907223167059,0,0
+TG-B59X5A599,2,"severe hypertensive emergency, onset today",2,0.6123550408891563,0.3561699375083114,0,0
+TG-AHI38BB8B,2,significant blunt thoracic trauma,2,0.7241171467260306,0.5555483749351167,0,0
+TG-02A8R795Y,2,"high fever with haemodynamic instability, worsening with movement",2,0.6969463408632877,0.5215091857399247,0,0
+TG-E7MAL0GDB,2,acute stroke with focal deficits，worsening over hours,2,0.8463320192022573,0.7473634649592693,0,0
+TG-AM6YBJYX1,2,open femur fracture with fever,2,0.8777163798818333,0.7861520084399515,0,0
+TG-04ZQWTFY8,2,peritonsillar abscess with trismus with fever,2,0.6130697774921712,0.33481536387796434,0,0
+TG-1SQHS3W8Q,2,spinal cord injury with deficit,2,0.9360230567217611,0.8921377521020143,0,0
+TG-JG2X8UU90,2,acute adrenal insufficiency,2,0.7585610649694489,0.569755704106577,0,0
+TG-I5SIN2WHY,2,"acute severe asthma, for 2 days",2,0.9623758958905311,0.9378751701572142,0,0
+TG-P4OUEPFZ0,2,"sudden loss of vision, intermittent",2,0.8474598481516236,0.7443377988633061,0,0
+TG-TKNRHW5T7,2,rapidly spreading cellulitis with systemic features,2,0.42827638639185356,0.04483668142568248,1,0
+TG-6HTGR1ZZF,2,bacterial meningitis suspected in known patient,2,0.9238220864930952,0.8830394730223845,0,0
+TG-V4LSEAKQL,2,aortic dissection suspected with rigors,2,0.7225244864001861,0.5032989855100604,0,0
+TG-Z4GH1XPV7,2,"temporal bone fracture, for 2 days",2,0.7158759263166893,0.5787597941159813,0,0
+TG-X03U9MXJ8,2,severe malaria with associated nausea,2,0.8410712623600566,0.7194019071338792,0,0
+TG-VVABVA12C,2,"epiglottitis suspected, since yesterday",2,0.9020898591608194,0.8380490461107214,0,0
+TG-2QUU1AFYR,2,stab wound abdomen stable in known patient,3,0.5583644832885957,0.2949548159044634,0,1
+TG-DQZS9X34K,2,orbital cellulitis with associated nausea,2,0.6467136445217686,0.43109033080616455,0,0
+TG-V8KYFMI5Q,2,"DKA moderate, intermittent",2,0.6005983529513923,0.4107478031841536,0,0
+TG-60WJCOAGT,2,severe acute abdomen with vomiting,2,0.9666286646058135,0.9440311776016088,0,0
+TG-B6O9VLIG1,2,severe allergic reaction with vomiting,2,0.7837657866336439,0.6344434925540812,0,0
+TG-9PEW2SRKL,2,"fall from height significant mechanism, since yesterday",2,0.6175582238010147,0.32777546767654225,0,0
+TG-DQA3H4JLA,2,open femur fracture with associated nausea,2,0.9372725508048472,0.894391207167631,0,0
+TG-AHOT2CUZH,2,significant epistaxis requiring intervention，worsening over hours,2,0.7574710873271958,0.625199624058044,0,0
+TG-BUNTLNVVD,2,ovarian torsion with diaphoresis,2,0.8166190090171938,0.7255433054651589,0,0
+TG-BCDZ0IK1Y,2,"severe malaria, since yesterday",2,0.6145564412232408,0.28306197186491117,0,0
+TG-HD1HI3RK1,2,acute mastoiditis with complications with associated nausea,2,0.45149560280453704,0.009523016921617056,1,0
+TG-13O9YFQSS,2,obstruction with bilious vomiting with vomiting,1,0.5039578529501264,0.064444822153153,1,0
+TG-COVG1248V,2,high-speed MVA multiple injuries with vomiting,2,0.8876182138091918,0.8156414295697021,0,0
+TG-51LOTCURA,2,"hyperglycaemic crisis, constant",2,0.7860553491720098,0.6534377575625807,0,0
+TG-AYXQ8RLHQ,2,"epiglottitis suspected, since yesterday",2,0.8280497645519567,0.691584166288459,0,0
+TG-ELYKJHSED,2,"thunderclap headache, worsening with movement",2,0.8146997245250611,0.7147276157378492,0,0
+TG-T2DLPRF15,2,symptomatic severe hypoglycaemia with diaphoresis,2,0.8862379417944702,0.8211926924514228,0,0
+TG-PD7CORQZQ,2,high fever with haemodynamic instability,2,0.7150643380677791,0.5779611295603537,0,0
+TG-SFSSSZWSO,2,"peritonsillar abscess with trismus, worsening with movement",2,0.4045919685536859,0.04817875998471133,1,0
+TG-V189CWOI5,2,"meningitis clinically suspected, onset today",2,0.719246771602681,0.5910577022963358,0,0
+TG-NX83BVM73,2,respiratory failure with hypoxia with rigors,2,0.7093952410558962,0.5218762224957524,0,0
+TG-F486J2THT,2,temporal bone fracture with fever,2,0.8376152249089691,0.7218550443692043,0,0
+TG-SIWAKIFF7,2,acute angle closure glaucoma，worsening over hours,2,0.8943367201051796,0.830720013772166,0,0
+TG-O32R2NF3Y,2,"testicular torsion, worsening with movement",2,0.9139867572010316,0.8584264836480335,0,0
+TG-DCJTM7EJO,2,"acute upper GI bleed haematemesis, constant",3,0.5585911550586871,0.3102334542783962,0,1
+TG-DH1FS1TLH,2,"traumatic eye injury significant, no prior history of this",2,0.8675537392445576,0.7857403727479946,0,0
+TG-YQ9ZG2MRV,2,significant head injury with LOC in known patient,2,0.8849132128975696,0.7957940813030755,0,0
+TG-5GJH8RRQQ,2,stab wound abdomen stable in known patient,2,0.8138497112912603,0.6756683295720207,0,0
+TG-FW0HFZQMP,2,"thunderclap headache, worsening with movement",2,0.8693210707408225,0.7684591753219963,0,0
+TG-NQ3Y1CZ65,2,severe hypertensive emergency with vomiting,2,0.8182126870807472,0.6676890010919175,0,0
+TG-B1NAXEWYR,2,"hyperglycaemic crisis, no prior history of this",2,0.7724566050100407,0.6252206472543917,0,0
+TG-0FNVLQBNV,2,high-speed MVA multiple injuries with rigors,2,0.8872794212035439,0.7992908282651847,0,0
+TG-GXP7WQDST,2,"obstruction with bilious vomiting, since yesterday",2,0.8018878148929947,0.6603292470379923,0,0
+TG-QCU8O283M,2,"acute urinary retention, since yesterday",2,0.8902587010606824,0.8322876976911522,0,0
+TG-4VXBGXDWO,2,"severe renal colic with single kidney, no prior history of this",2,0.7483387538948032,0.6298606629022298,0,0
+TG-NGF15WX78,2,near-drowning with associated nausea,2,0.7006029602035481,0.5179771949010261,0,0
+TG-HBKVA1NVU,2,significant epistaxis requiring intervention,2,0.908476253384757,0.8531377623569286,0,0
+TG-5VUWFE7SM,2,"meningitis clinically suspected, since yesterday",2,0.7764440152369471,0.6490699875500537,0,0
+TG-A0GSTLLN2,2,"hyperglycaemic crisis, no prior history of this",2,0.7392095391709598,0.5602504466396123,0,0
+TG-CMWLEK3QN,2,significant self-neglect with medical complications in known patient,2,0.8418940476184757,0.7407087569742759,0,0
+TG-LG6VKRTUO,2,thunderclap headache with rigors,2,0.7020916904514278,0.5713332158588879,0,0
+TG-2KHU4C9IF,2,chest pain with diaphoresis and arm radiation in known patient,2,0.6653439953955883,0.49226149328599017,0,0
+TG-CBJZ3P85Z,2,obstruction with bilious vomiting with fever,2,0.9366275515041103,0.8969957799057746,0,0
+TG-0HBEGOJUE,2,"spinal cord injury with deficit, no prior history of this",2,0.7140444587486521,0.5130236514197007,0,0
+TG-2632SU4AR,2,"chest pain with diaphoresis and arm radiation, worsening with movement",2,0.9151419627874847,0.861181631942475,0,0
+TG-0PK5NFZRX,2,"acute mania with risk, since yesterday",2,0.9050112112112152,0.846389630761105,0,0
+TG-RGIM7CY46,2,"sepsis with altered mental status, intermittent",2,0.8232734557810922,0.7073168792202235,0,0
+TG-G9MEVIAYY,2,decompensated heart failure with vomiting,2,0.46561280354093626,0.023756206377917477,1,0
+TG-9HVSM6O7X,2,stab wound abdomen stable in known patient,2,0.860018997965212,0.7559755112418366,0,0
+TG-TQDBEKEWL,2,"retinal detachment, worsening with movement",2,0.6181245242621897,0.40253540937593335,0,0
+TG-XE4E88CR6,2,acute urinary retention with fever,2,0.9324182990608765,0.8908946863828731,0,0
+TG-QW7UCXNE0,2,"sepsis with altered mental status, worsening with movement",2,0.8586807271092152,0.7570775531668096,0,0
+TG-Q0ECJAJM9,2,"epiglottitis suspected, intermittent",2,0.871705616303589,0.796993582223935,0,0
+TG-IXD797A87,2,"significant self-neglect with medical complications, onset today",2,0.9164426637264823,0.8680633941480372,0,0
+TG-5ASLE8OLC,2,temporal bone fracture,3,0.6251594137276523,0.46374568791308707,0,1
+TG-4G9H3HPD2,2,"severe dyspnoea at rest, onset today",2,0.5674548616726967,0.3491282333182111,0,0
+TG-EL5EO8OVT,2,"bullous pemphigoid acute, constant",2,0.8283229707169165,0.6904280222172918,0,0
+TG-J8A7CG67O,2,"acute adrenal insufficiency, intermittent",2,0.8642745571087539,0.7702484157257913,0,0
+TG-R3R88GEXE,2,shoulder dislocation with vascular compromise,2,0.4642820503322452,0.19692926491331003,1,0
+TG-JM0J2S4SD,2,"acute NSTEMI, intermittent",2,0.8687699660831945,0.8050980138114086,0,0
+TG-QYPUYG727,2,"rapidly spreading cellulitis with systemic features, constant",2,0.4473969961821496,0.1277825718232527,1,0
+TG-5SSSYFP11,2,severe allergic reaction with associated nausea,2,0.6186573297492522,0.34802564441289013,0,0
+TG-SBN0BSAOC,2,"decompensated heart failure, onset today",2,0.6479229474728542,0.4343450204023075,0,0
+TG-01L1E3RZJ,2,"testicular torsion, onset today",2,0.7372183350286287,0.5431820640105786,0,0
+TG-TM9LKC519,2,sepsis with altered mental status with associated nausea,2,0.8446456369387506,0.7393888774313983,0,0
+TG-05G713U7A,2,"peritonsillar abscess with trismus, since yesterday",2,0.5205839455518233,0.12020339685274989,1,0
+TG-G9O5KV80H,2,decompensated heart failure in known patient,2,0.5145164928197883,0.2095433207609676,1,0
+TG-OJI5C0518,2,acute altered mental status in known patient,2,0.9413533724795584,0.9020954322300643,0,0
+TG-4PUUOHXKT,2,severe acute abdomen with rigors,2,0.9729234397625542,0.9545591270440644,0,0
+TG-KHHLMJ0P8,2,"respiratory failure with hypoxia, no prior history of this",2,0.722171257179983,0.5308117840489198,0,0
+TG-Z7IGX42I8,2,bacterial meningitis suspected，worsening over hours,2,0.8707427396682088,0.7762219525701551,0,0
+TG-HR5U182CA,2,"eczema herpeticum, no prior history of this",2,0.4175756760544495,0.09544139392958523,1,0
+TG-5GE3UDLVD,2,open fracture with contamination，worsening over hours,2,0.8354320117082703,0.7324637233440235,0,0
+TG-WD40OU2L4,2,acute severe asthma in known patient,2,0.9163632327476552,0.854122518097659,0,0
+TG-PE6GLBDYS,2,"urosepsis, worsening with movement",2,0.8946833763024388,0.8239640123221009,0,0
+TG-4VADQW4LS,2,"acute mastoiditis with complications, since yesterday",2,0.8950912429556143,0.8390869738451474,0,0
+TG-F72NKLE5Q,2,"severe malaria, onset today",2,0.9453717248047521,0.9081742747644687,0,0
+TG-XMPA2KAGH,2,"urosepsis, for 2 days",2,0.7641910238818175,0.6245371203206871,0,0
+TG-D71TNPLVZ,2,chest pain with diaphoresis and arm radiation with rigors,2,0.7647450120726191,0.6350480100244146,0,0
+TG-2YBO74CUT,2,severe malaria with fever,2,0.9355525284354061,0.8921704443574372,0,0
+TG-W80XF1ZOK,2,"high-speed MVA multiple injuries, worsening with movement",2,0.8989568625332381,0.8545429841975765,0,0
+TG-UMQ2J1HMC,2,"meningitis clinically suspected, worsening with movement",2,0.9339607271977783,0.890002087228422,0,0
+TG-11KD7JR8Q,2,moderate-large pulmonary embolism with associated nausea,2,0.3626563733267059,0.016782869497667996,1,0
+TG-SMIMAMWF1,2,open femur fracture,2,0.8596719302694378,0.7705629783911147,0,0
+TG-LHI0AUZW1,2,"acute angle closure glaucoma, onset today",2,0.5250485068975078,0.17268146767196385,1,0
+TG-HELQ1QDL6,2,acute adrenal insufficiency with diaphoresis,2,0.848056104398478,0.7304816043162187,0,0
+TG-S6EIDDY47,2,acute urinary retention with vomiting,2,0.9424941442334431,0.9052126682135692,0,0
+TG-X7GHDB813,2,ovarian torsion,2,0.48721992478133147,0.053770133477578475,1,0
+TG-XKZOQDV0R,2,"acute pancreatitis with organ dysfunction, intermittent",2,0.829390309190714,0.7149103116371547,0,0
+TG-XL5Z2OAEP,2,"serious deliberate overdose, constant",2,0.46451036722186,0.2245190973793465,1,0
+TG-LLHBU2BGJ,2,"severe hypertensive emergency, intermittent",2,0.7928330610279878,0.6806032079213817,0,0
+TG-GZGI1ZM33,2,significant epistaxis requiring intervention with diaphoresis,2,0.9114289276235732,0.8582274097926184,0,0
+TG-IF8SO8KEC,2,"open fracture with contamination, since yesterday",2,0.7927868765593516,0.6294050453450815,0,0
+TG-ZSEAMU12L,2,hypothermia moderate with rigors,2,0.4970560516031095,0.18717981218035074,1,0
+TG-OHS3UZMBQ,2,"thunderclap headache, intermittent",2,0.5728632575058857,0.373239043849881,0,0
+TG-4F0NH86XR,2,"serious deliberate overdose, for 2 days",2,0.8292786466345368,0.7219336143252165,0,0
+TG-W31OTJFIF,2,"severe back pain with new incontinence, worsening with movement",2,0.7533927822605775,0.607237598770006,0,0
+TG-KY2FEJ899,2,meningitis clinically suspected with fever,2,0.6509921609175388,0.4681789810344493,0,0
+TG-EYHQFDJC4,2,"DKA moderate, worsening with movement",2,0.7908690300332495,0.6676130903787916,0,0
+TG-9TG3JTQX6,2,"stab wound abdomen stable, constant",2,0.7728014735895153,0.6402691065793024,0,0
+TG-QZEQO1W1V,2,"symptomatic severe hypoglycaemia, for 2 days",2,0.8915426712579385,0.835135217402309,0,0
+TG-UVINHOIVA,2,"acute urinary retention, since yesterday",2,0.718299946966529,0.47947216264585335,0,0
+TG-B2BREQ5GZ,2,testicular torsion，worsening over hours,2,0.41220125468970875,0.20277435433790086,1,0
+TG-ZMBPVPFX7,2,"acute adrenal insufficiency, onset today",2,0.6179379532791255,0.3328602306077553,0,0
+TG-TOKBM80FO,2,"high-speed MVA multiple injuries, for 2 days",2,0.8919835551049,0.8132726880619254,0,0
+TG-Q0ITM83GA,2,symptomatic severe hypoglycaemia，worsening over hours,2,0.8746679777902221,0.7758218912909893,0,0
+TG-YOC6UWJ28,2,near-drowning with vomiting,2,0.7264044305474647,0.557512740451758,0,0
+TG-9Z44BC7M5,2,acute altered mental status with rigors,2,0.9052362550041216,0.8279683881686276,0,0
+TG-8Q3PCDPQ1,2,hyperglycaemic crisis，worsening over hours,2,0.9029089630644843,0.8374509595747358,0,0
+TG-YI31GZJSH,2,stab wound abdomen stable with vomiting,2,0.8134625798546453,0.7010786219880847,0,0
+TG-98EUN9CRW,2,"acute severe psychosis, for 2 days",2,0.9158250558082858,0.8494049437531346,0,0
+TG-IHIC3VKYN,2,"spinal cord injury with deficit, constant",2,0.5357215289967187,0.1615858144126518,1,0
+TG-EUMOEE8IX,2,"symptomatic severe hypoglycaemia, constant",1,0.6872862631519434,0.43569279177306863,0,0
+TG-I0ZKW6XTD,2,open fracture with contamination in known patient,2,0.7583682103233076,0.5721766429319736,0,0
+TG-GJXEES10V,2,"symptomatic severe hypoglycaemia, constant",2,0.8698983622735003,0.7762896742777209,0,0
+TG-IHWDLM3YV,2,"sudden loss of vision, intermittent",2,0.9222191803458127,0.8748131115852626,0,0
+TG-7UFKVSBSR,2,fall from height significant mechanism with diaphoresis,2,0.7669387012578094,0.6360765837227909,0,0
+TG-CX3OMEQ54,2,rapidly spreading cellulitis with systemic features with rigors,2,0.5208479756671511,0.22298165189481717,1,0
+TG-AP9B7UMJR,2,"severe self-harm, for 2 days",2,0.8879998588470988,0.8087298460390533,0,0
+TG-HLP3XTSB5,2,peritonsillar abscess with trismus with associated nausea,2,0.9319459866355394,0.8836961591966995,0,0
+TG-3Q7DC93WW,2,acute NSTEMI with vomiting,2,0.8790360494299487,0.7856233817416943,0,0
+TG-RQ5RP82XW,2,acute pancreatitis with organ dysfunction with associated nausea,2,0.6746529821608985,0.49298283440461743,0,0
+TG-VAGHP671Y,2,"acute angle closure glaucoma, intermittent",2,0.8110719123407625,0.6644214206195813,0,0
+TG-35VPG51BJ,2,severe self-harm with associated nausea,2,0.9470779041384778,0.912256137548345,0,0
+TG-X2PZA8Z38,2,"epiglottitis suspected, onset today",2,0.44624693401342125,0.06531390765331468,1,0
+TG-5IJPHGC60,2,hypothyroid coma in known patient,2,0.5781364495690136,0.32421883344093355,0,0
+TG-25Y1L2PC0,2,"high-speed MVA multiple injuries, for 2 days",2,0.842843088156053,0.7199461201124321,0,0
+TG-B8OBMW32D,2,"significant epistaxis requiring intervention, worsening with movement",2,0.8873460266082673,0.7969508866477513,0,0
+TG-0HENNG3J9,3,"erythema migrans tick bite, since yesterday",3,0.9238455405357018,0.8889607256581613,0,0
+TG-8UWS1WXWN,3,corneal abrasion with rigors,3,0.966699547097065,0.9540426014345674,0,0
+TG-ENBMMDBXO,3,STI with systemic features with fever,3,0.6651878693342241,0.4814728806712838,0,0
+TG-5Q0EWBWCK,3,unexplained weight loss with systemic symptoms with vomiting,3,0.9560094189933113,0.9410589691362211,0,0
+TG-U4NQNX6GK,3,"shingles with pain, onset today",3,0.6091083382418188,0.324127499814024,0,0
+TG-L3HM5VPQL,3,new facial droop resolved，worsening over hours,3,0.9477717346508141,0.9232173830390602,0,0
+TG-60G9OXI6S,3,"suspected rib fracture, onset today",3,0.9424799300365869,0.9138450294608331,0,0
+TG-EUIMVZK5X,3,"hyperglycaemia with symptoms, intermittent",3,0.9423480988146089,0.920535179941906,0,0
+TG-6T49EYQG6,3,"coffee-ground vomiting, constant",3,0.7378423414601937,0.6112624665921145,0,0
+TG-4TXU8GKS5,3,severe tonsillitis with dysphagia,3,0.5406966768542483,0.2535189575969541,1,0
+TG-A69NJ7NY6,3,fall with injury unclear with associated nausea,3,0.5580216676152836,0.3591970537120719,0,0
+TG-2L0W8GJ33,3,sinusitis severe with rigors,3,0.4733553936728157,0.1648035833166906,1,0
+TG-S002F29JK,3,"chest tightness with dyspnoea, since yesterday",3,0.9148712435347691,0.8809887584842372,0,0
+TG-C751HBTBU,3,"acute anxiety with functional impairment, for 2 days",3,0.507743658297451,0.2781629694600741,1,0
+TG-KPUCZDJ9G,3,"STI with systemic features, constant",3,0.9243712264849546,0.8902507604034346,0,0
+TG-3QHAZHOOM,3,conjunctival haemorrhage with fever,3,0.94029973097486,0.9118470014375571,0,0
+TG-E1JXTKA9C,3,pleuritic chest pain with associated nausea,3,0.790703492762512,0.7159403464897229,0,0
+TG-DF7ZOT87I,3,moderate pancreatitis stable in known patient,3,0.535884914083729,0.19456135319005713,1,0
+TG-0PCWKUB3V,3,hypoglycaemia resolved in known patient,3,0.4936557891232093,0.2070952775073045,1,0
+TG-M464O9ASZ,3,coffee-ground vomiting with rigors,3,0.5804964458540107,0.32579836726178424,0,0
+TG-SNRT4M5X1,3,hot swollen joint septic arthritis query,3,0.716408130589973,0.5916898405468791,0,0
+TG-TIDWGC852,3,"suicidal ideation without plan, intermittent",3,0.964373644175846,0.9501389394229912,0,0
+TG-ZIOPCQ7BH,3,"new facial droop resolved, intermittent",3,0.8126023582927702,0.6938955094696971,0,0
+TG-KWNI2DQRY,3,"blunt abdominal trauma stable vitals, no prior history of this",3,0.924550535359927,0.8969799405946716,0,0
+TG-R89EUZE9D,3,sinusitis severe with fever,2,0.5270669985654276,0.2352443025739579,1,0
+TG-7U55UC5T2,3,"chest tightness with dyspnoea, worsening with movement",3,0.946088321431892,0.9244852634397446,0,0
+TG-9RIUGFHBC,3,haematuria significant with vomiting,3,0.4330224741681271,0.18904798992966496,1,0
+TG-DIS29JRL7,3,coffee-ground vomiting with rigors,3,0.8461793655311284,0.7752494056915664,0,0
+TG-3YH6DIOQC,3,"wound infection localised, worsening with movement",3,0.9107660561189458,0.8748916518028409,0,0
+TG-7B4DOWE8J,3,"closed ankle fracture, constant",3,0.9489584475166141,0.92891148220367,0,0
+TG-CW1L4ICBD,3,"STI with systemic features, worsening with movement",3,0.7284892210346706,0.6091861183694901,0,0
+TG-BRIJHS9QO,3,confusion in elderly patient with associated nausea,3,0.5687596990167847,0.3802973043392196,0,0
+TG-VNV3BIDTB,3,allergic rash moderate with vomiting,3,0.6863687094705624,0.5003283719002074,0,0
+TG-G6DN8YXX9,3,"exertional chest pain, no prior history of this",3,0.853006351410788,0.7682251990602053,0,0
+TG-KHWFN5X1I,3,conjunctival haemorrhage,3,0.8877434251963509,0.837002448556657,0,0
+TG-9S2ZNA4QC,3,red painful eye with associated nausea,3,0.43330158062903446,0.16162959262922127,1,0
+TG-CBP8HTF78,3,closed ankle fracture with fever,3,0.7242712373448781,0.5578563648631382,0,0
+TG-AQJ2F5NUZ,3,"severe migraine with photophobia, since yesterday",3,0.7859134562841708,0.6678277613272561,0,0
+TG-MI0UB33MC,3,severe tonsillitis with dysphagia，worsening over hours,3,0.8148956023566525,0.7450618172369197,0,0
+TG-J7WEWOFUQ,3,appendicitis clinically suspected with vomiting,3,0.9478689320565777,0.9243600603396421,0,0
+TG-C4OSQFSRI,3,"fatigue with abnormal vitals, intermittent",4,0.5670048574074158,0.2237041185173484,0,1
+TG-R8XI6ZLMN,3,knee injury unable to weight bear,3,0.8248141956318442,0.7596264155918332,0,0
+TG-UZS11ASKY,3,"transient limb weakness, for 2 days",3,0.7932519246921403,0.6909220857724025,0,0
+TG-HOZFD6Y9G,3,unexplained weight loss with systemic symptoms,3,0.9405496840974404,0.9185399265484752,0,0
+TG-SR7G6I1LV,3,general deterioration elderly,3,0.9377515273279938,0.9128925803927841,0,0
+TG-0Q1LQFN40,3,pyelonephritis with systemic features，worsening over hours,3,0.9658121168408952,0.9526172177980875,0,0
+TG-3N6AAKVBD,3,new-onset jaundice with rigors,3,0.9389254853548705,0.9131635843354253,0,0
+TG-54IJNMMAS,3,moderate facial trauma,3,0.7383372871079174,0.5946105871759144,0,0
+TG-9QJHA3OUA,3,closed ankle fracture with rigors,3,0.6426743835199012,0.4794015316415965,0,0
+TG-23UIGPK44,3,transient limb weakness with rigors,3,0.8388057386480741,0.7396617955672398,0,0
+TG-KZA5DPQ8S,3,substance intoxication，worsening over hours,3,0.815159938868819,0.7193077081588595,0,0
+TG-TXP2UAWS9,3,erythema migrans tick bite with vomiting,3,0.9494232883703119,0.9280601136352369,0,0
+TG-RSX29CZCQ,3,moderate pancreatitis stable,3,0.5310448654745139,0.18655330538385867,1,0
+TG-ECSH0DMZE,3,"conjunctival haemorrhage, onset today",3,0.93341794653458,0.9045967742719,0,0
+TG-I1Z5QFEA8,3,"suspected rib fracture, worsening with movement",3,0.8830616739709146,0.8375570602996302,0,0
+TG-TYC8Y65D8,3,thyroid-related symptoms with rigors,3,0.8695536785306547,0.8020822276428232,0,0
+TG-CV6HOAZQH,3,"acute vertigo with vomiting, worsening with movement",3,0.4830370334797815,0.15923156477849482,1,0
+TG-WLWJ3L5NA,3,corneal abrasion with fever,3,0.9049088242956868,0.8712290780118501,0,0
+TG-LJXPFKLKL,3,wound infection localised with vomiting,3,0.9007115056208145,0.8571639909797649,0,0
+TG-7IMIE5QWZ,3,"chest tightness with dyspnoea, intermittent",3,0.7764613909775802,0.6363623865988419,0,0
+TG-1OVFPA3Y8,3,haematuria significant with vomiting,3,0.4862620773635572,0.24619259799155407,1,0
+TG-8D381CK6G,3,"conjunctival haemorrhage, no prior history of this",3,0.8741712465727428,0.8115964513191526,0,0
+TG-8F81PT7XV,3,"general deterioration elderly, worsening with movement",3,0.6313813758990194,0.46745398370382807,0,0
+TG-0KMO5E78Y,3,hyperglycaemia with symptoms in known patient,3,0.8831151671891122,0.8331475639384632,0,0
+TG-6ED9RQ6XK,3,"suspected dengue fever, for 2 days",3,0.7897361724792834,0.6969198129394824,0,0
+TG-1ZZCSV6TR,3,"knee injury unable to weight bear, no prior history of this",3,0.7901157787833282,0.6915332709728796,0,0
+TG-2GEVRINEZ,3,foreign body throat in known patient,3,0.6576082416627881,0.478405789916602,0,0
+TG-DONZMJJYM,3,allergic rash moderate with associated nausea,3,0.9220197237965873,0.8884320318570536,0,0
+TG-QVOZ4HTTJ,3,sudden visual blurring with rigors,3,0.9600701983570485,0.9436790266928607,0,0
+TG-52290QJ69,3,"new productive cough with night sweats, worsening with movement",3,0.7259389453349985,0.5932462024076179,0,0
+TG-K4OO0N6T8,3,severe migraine with photophobia with fever,3,0.8984924439265173,0.8581296465974009,0,0
+TG-KNKPE3FAU,3,Cushing features query in known patient,3,0.9043688379866951,0.8724921940727466,0,0
+TG-7T9T3MUTF,3,scalp laceration actively bleeding with fever,3,0.9131000018718077,0.87691630490429,0,0
+TG-7PC2R7BDZ,3,"suicidal ideation without plan, constant",3,0.8856483011282797,0.8308920879031292,0,0
+TG-1TGIVT0FU,3,"suicidal ideation without plan, onset today",3,0.9134974746167677,0.8805150524517327,0,0
+TG-RMUWO75VI,3,knee injury unable to weight bear,3,0.8416355428019481,0.781588939612161,0,0
+TG-HQNLI330M,3,cellulitis localised in known patient,3,0.46736378683225055,0.17501738902746417,1,0
+TG-GEEXAM3GY,3,moderate facial trauma with associated nausea,3,0.9246647132461567,0.8900188725766649,0,0
+TG-5FDP3ZAM1,3,suicidal ideation without plan,3,0.9482294096034706,0.9243230042618691,0,0
+TG-T6Y2F3HXA,3,"moderate facial trauma, constant",3,0.9514019103974285,0.929572301976226,0,0
+TG-PG9DGROA8,3,"fever with unknown source >39°C, constant",3,0.8619242021788273,0.790250756808695,0,0
+TG-WZGBO90RY,3,moderate asthma exacerbation with vomiting,3,0.932280169982199,0.9075163169494876,0,0
+TG-ASDI7E2VV,3,"moderate epistaxis, intermittent",3,0.7817427879792315,0.6985908944250382,0,0
+TG-CNNLKWQRT,3,"sudden visual blurring, constant",3,0.8201004354314315,0.7227250498455907,0,0
+TG-ORIF61ZAY,3,"allergic rash moderate, intermittent",3,0.9440335273478149,0.9215278990659874,0,0
+TG-FMCOZFW41,3,"new-onset jaundice, onset today",3,0.8966769215333456,0.8515548746034585,0,0
+TG-RFP4887P0,3,"erythema migrans tick bite, worsening with movement",3,0.9697303684077279,0.9583519538434988,0,0
+TG-QEN4P5681,3,"closed ankle fracture, since yesterday",3,0.9007596162165097,0.8607614530701685,0,0
+TG-02P2GCY0Q,3,"appendicitis clinically suspected, no prior history of this",3,0.8667561572279618,0.8037691586653182,0,0
+TG-77YFHQPRO,3,"appendicitis clinically suspected, no prior history of this",3,0.869646380877639,0.809565836551601,0,0
+TG-L56EWZ583,3,fever with unknown source >39°C with fever,3,0.7986002753437574,0.7125861433609177,0,0
+TG-FLRV2DRKA,3,hyperglycaemia with symptoms with associated nausea,4,0.3529925582343952,0.008835834378840557,1,1
+TG-8M8FZL2SU,3,"dysuria with systemic features, for 2 days",3,0.8498872555093774,0.7893260502387374,0,0
+TG-QBHFWAAMK,3,"hot swollen joint septic arthritis query, worsening with movement",3,0.7334852251257908,0.6480625778368764,0,0
+TG-5UGLDYI6S,3,fever with unknown source >39°C with vomiting,3,0.4332600579943117,0.16362849552173186,1,0
+TG-24KXKK9K4,3,"new-onset jaundice, onset today",2,0.5290637987280494,0.1707453390355218,1,0
+TG-VJPC59566,3,"foreign body throat, onset today",3,0.6094069517015502,0.3354425009923408,0,0
+TG-0L7GVEDDW,3,"suspected rib fracture, worsening with movement",3,0.7178083553347526,0.5622785259586783,0,0
+TG-MJRFPQCTU,3,"hyperglycaemia with symptoms, onset today",3,0.7708590342683264,0.640219592667635,0,0
+TG-E1MAFQVDO,3,erythema migrans tick bite with vomiting,3,0.9373276933691004,0.9135924239233725,0,0
+TG-C5U6EV0NX,3,"community-acquired pneumonia with fever, onset today",3,0.7721232656110959,0.6576041462567312,0,0
+TG-I2AX2YXDK,3,"moderate pancreatitis stable, for 2 days",3,0.6982539951708848,0.5082245999580683,0,0
+TG-OMEBZEMXQ,3,dehydration moderate，worsening over hours,3,0.8677713879130664,0.7821778645131452,0,0
+TG-59JPH1C54,3,wound infection localised,3,0.9193962214291462,0.887527623027705,0,0
+TG-66MAJVL4X,3,severe migraine with photophobia,3,0.927550484034917,0.9003558511839332,0,0
+TG-8QZH0TGDD,3,"coffee-ground vomiting, for 2 days",3,0.9121837850210484,0.8800556125361609,0,0
+TG-JZ4EC2DPW,3,moderate epistaxis with fever,3,0.9065544374433674,0.8536470964666274,0,0
+TG-TJWMLM5OJ,3,"sudden visual blurring, for 2 days",3,0.8018188898762175,0.6845537928075884,0,0
+TG-J04W2JZ47,3,"suspected rib fracture, worsening with movement",3,0.8247464723573726,0.719189893550718,0,0
+TG-U5A59HKRI,3,Cushing features query with rigors,3,0.9624975662682879,0.948453113625033,0,0
+TG-HQL1XCYSL,3,"suicidal ideation without plan, no prior history of this",3,0.9003004508624877,0.8575813022402073,0,0
+TG-MOROJW2KE,3,acute stress reaction with rigors,3,0.6733153632275499,0.48099315898494716,0,0
+TG-I0V1Z237A,3,thyroid-related symptoms in known patient,3,0.6855770687605744,0.5252899367093568,0,0
+TG-JUY1QUS34,3,"suspected rib fracture, constant",3,0.9210866984966743,0.8890883394062455,0,0
+TG-3V7EGVK9Q,3,"closed ankle fracture, onset today",3,0.9503512960082704,0.9309519555125687,0,0
+TG-SHZMVF3DE,3,"moderate facial trauma, constant",3,0.9488166989764483,0.9256466908500521,0,0
+TG-R1LADUWR9,3,community pneumonia moderate with associated nausea,3,0.9317786283716278,0.9063190844649616,0,0
+TG-45CQEIVLX,3,"hyperglycaemia with symptoms, onset today",3,0.7644919054416859,0.6417997312234007,0,0
+TG-7PS2SB1LA,3,sudden visual blurring with associated nausea,3,0.8739535044502555,0.8171528505607907,0,0
+TG-WNNRTS0UR,3,shingles with pain with diaphoresis,4,0.5135603320625103,0.25139738103991865,1,1
+TG-Q74TC6QOC,3,new facial droop resolved with associated nausea,3,0.9147066194124834,0.8770526580883342,0,0
+TG-5RN110N4W,3,"acute stress reaction, onset today",3,0.7330190882277086,0.6199375536893321,0,0
+TG-RO20XCYCV,3,"pyelonephritis with systemic features, no prior history of this",3,0.9152306025013506,0.8828602095800759,0,0
+TG-X6LR8UG8W,3,"sinusitis severe, no prior history of this",3,0.664711542807291,0.5326840221154743,0,0
+TG-RRMYKNT38,3,"dyspnoea on exertion, for 2 days",3,0.8772340144130232,0.8141896296652712,0,0
+TG-YC0JL90DG,3,"blunt abdominal trauma stable vitals, worsening with movement",3,0.851605676575269,0.7796087071113489,0,0
+TG-WBX1IPCLQ,3,"acute stress reaction, for 2 days",3,0.9410501157231158,0.9178155622994245,0,0
+TG-PC63N8W48,3,moderate abdominal pain with associated nausea,3,0.9308923410131098,0.9030921671908215,0,0
+TG-VY823PNE8,3,"dehydration moderate, intermittent",3,0.7838693302769358,0.6529588015599169,0,0
+TG-MH1IGLCQM,3,new facial droop resolved,3,0.8221721260072055,0.7102107254601597,0,0
+TG-8DEW79L6T,3,chest tightness with dyspnoea in known patient,3,0.9183728705625468,0.8815937194962938,0,0
+TG-XD6E9M54O,3,"new facial droop resolved, no prior history of this",3,0.8054150950531691,0.705232717576033,0,0
+TG-UY4OA6V5H,3,suspected dengue fever,3,0.9095078389788219,0.869612390887284,0,0
+TG-9WF14Q5S9,3,"allergic rash moderate, constant",3,0.8991444040852378,0.8618857457586394,0,0
+TG-HHLT6QR7H,3,"sudden visual blurring, worsening with movement",3,0.8895517719262696,0.8473306404486025,0,0
+TG-Y3IVQ4XSO,3,suspected dengue fever with diaphoresis,3,0.7595659414133221,0.6634171856442196,0,0
+TG-0ZQ55NAPN,3,"hypoglycaemia resolved, constant",3,0.8542329154877111,0.7856129905952032,0,0
+TG-4E76CDIQI,3,community-acquired pneumonia with fever with vomiting,3,0.8939796000224604,0.8544746924822906,0,0
+TG-KDXW8L4VU,3,acute stress reaction with fever,3,0.8287573372996715,0.7629540533947383,0,0
+TG-0VISF46U0,3,"otitis media with complications, for 2 days",3,0.6724430599222825,0.5225595983581537,0,0
+TG-5OEMUMNH8,3,fever with unknown source >39°C with associated nausea,3,0.659303833647495,0.5494216142287308,0,0
+TG-3BKC9E1WF,3,new onset atrial fibrillation，worsening over hours,3,0.7249289341432104,0.5741271799399452,0,0
+TG-CXQP7P6PI,3,"sinusitis severe, constant",3,0.8577564585492742,0.7954163251479458,0,0
+TG-1984ZFMOY,3,"knee injury unable to weight bear, onset today",3,0.8288876470257479,0.7556966540744994,0,0
+TG-VDW9BM6SP,3,spreading wound infection with fever,3,0.8613471028922537,0.7876942356542458,0,0
+TG-LB7WXZHT3,3,"closed ankle fracture, no prior history of this",3,0.9186847598622655,0.8860618114488397,0,0
+TG-QC5B8XMTY,3,"scalp laceration actively bleeding, for 2 days",3,0.9155191451789789,0.8704986197443678,0,0
+TG-DUY9WX8KX,3,confusion in elderly patient with vomiting,3,0.6494141401571739,0.4438548772679419,0,0
+TG-BAI4L5540,3,suicidal ideation without plan in known patient,3,0.8289809601472931,0.7445244081104524,0,0
+TG-XP42408J5,3,"palpitations with near-syncope, constant",3,0.7572460561435261,0.6160053444432336,0,0
+TG-FCOM6ZH5X,3,"moderate facial trauma, worsening with movement",3,0.7915631231249611,0.679156530608843,0,0
+TG-DYPE1NOLZ,3,"closed ankle fracture, no prior history of this",3,0.944405789728057,0.9204962302066897,0,0
+TG-EH96UZT21,3,"chest tightness with dyspnoea, worsening with movement",3,0.9337509320752708,0.9058124274884124,0,0
+TG-SJ7DNDUHV,3,"acute stress reaction, since yesterday",3,0.6892370010113374,0.5788762033768005,0,0
+TG-EUID5KN1F,3,erythema migrans tick bite，worsening over hours,3,0.9640740806851975,0.9483889430682406,0,0
+TG-50VVWFPYJ,3,palpitations with near-syncope with associated nausea,3,0.9220630498775588,0.8913925826623359,0,0
+TG-R554MGKS7,3,coffee-ground vomiting with fever,3,0.9293830185535124,0.9011332259281377,0,0
+TG-TDUMFZAM9,3,"acute psychiatric decompensation, constant",3,0.7112949101381322,0.5571727128780772,0,0
+TG-H7NRTLDLS,3,"hypoglycaemia resolved, onset today",3,0.9199852825456823,0.8874906639382213,0,0
+TG-6K325TLJ3,3,moderate pancreatitis stable with rigors,3,0.7539691034962888,0.6532679506196902,0,0
+TG-MDWQX5CXE,3,"red painful eye, onset today",3,0.6069489184580084,0.3687120363038341,0,0
+TG-TKDCVISPE,3,allergic rash moderate with fever,3,0.9615782499504105,0.9447890329103124,0,0
+TG-3QWJXHR2Y,3,severe tonsillitis with dysphagia,4,0.5148286258635447,0.3631264869006587,1,1
+TG-LM5PEDJNX,3,knee injury unable to weight bear with associated nausea,3,0.32962659436481007,0.021258944794365964,1,0
+TG-YKZ893N11,3,"STI with systemic features, worsening with movement",3,0.8112049240814031,0.7232756764506193,0,0
+TG-TK07IEED3,3,"corneal abrasion, since yesterday",3,0.3808170108672775,0.034749109905562514,1,0
+TG-L268GK9W5,3,moderate abdominal pain,3,0.9062148312599664,0.8508302637614787,0,0
+TG-L965ZX739,3,scalp laceration actively bleeding with vomiting,3,0.8148751536732037,0.7137725688531487,0,0
+TG-WM0DIUD7G,3,new facial droop resolved，worsening over hours,3,0.9274496026682568,0.8984016243131014,0,0
+TG-FAP58JAUR,3,"chest tightness with dyspnoea, onset today",3,0.9563330344143985,0.937378070479415,0,0
+TG-BNL2DIOAS,3,"new-onset jaundice, for 2 days",3,0.9389117347694008,0.917060769080575,0,0
+TG-J5G75BWV7,3,"foreign body throat, for 2 days",3,0.9119081053384005,0.8674669552053492,0,0
+TG-W2G2LK13X,3,"transient limb weakness, no prior history of this",3,0.9197453867633859,0.8909847182275762,0,0
+TG-ZQTK979A8,3,"Cushing features query, onset today",3,0.9489599466419567,0.9301821100475703,0,0
+TG-LZ1BW76LC,3,substance intoxication with rigors,3,0.9283405189271895,0.9001489097524803,0,0
+TG-6AGRHMF4Y,3,"moderate abdominal pain, onset today",3,0.7916859005438998,0.6377079966584744,0,0
+TG-SMMFFW4JF,3,exertional chest pain with fever,3,0.9677577325435246,0.954248611618688,0,0
+TG-02ND0P996,3,moderate facial trauma,3,0.8257930289886675,0.713493617802146,0,0
+TG-8A8Z02D5R,3,"foreign body throat, intermittent",3,0.9188137416993336,0.8904048361037221,0,0
+TG-IXCJDPI5Q,3,"acute stress reaction, worsening with movement",3,0.6353939167066204,0.4159860103831081,0,0
+TG-A3ET1YQEV,3,"transient limb weakness, constant",3,0.8957897152537756,0.8516555853622747,0,0
+TG-4LO0EXHHC,3,thyroid-related symptoms in known patient,3,0.7196636432182645,0.5637974665140233,0,0
+TG-VZ37YTTON,3,"exertional chest pain, no prior history of this",3,0.741566138057242,0.5833493823562906,0,0
+TG-UFB23MA96,3,"pyelonephritis with fever, no prior history of this",3,0.8905349449884131,0.8518849517183701,0,0
+TG-CE4ZY5KEG,3,"general deterioration elderly, no prior history of this",3,0.7543109901912499,0.6131166707195531,0,0
+TG-D921LZR5Q,3,"moderate asthma exacerbation, worsening with movement",3,0.9034799541792357,0.8650518822545602,0,0
+TG-X25T243P8,3,new productive cough with night sweats,3,0.9160886317068981,0.8782296285041084,0,0
+TG-UH63JEOFB,3,"chest tightness with dyspnoea, worsening with movement",3,0.9342580361537777,0.9058880245217571,0,0
+TG-UJQWPBSPS,3,moderate facial trauma with fever,3,0.9362613914199497,0.9042046108328314,0,0
+TG-W4RU9HLS9,3,"red painful eye, no prior history of this",3,0.8670576978229487,0.8121215530080234,0,0
+TG-8IFWNHZDP,3,"new-onset jaundice, intermittent",3,0.8998290834887859,0.8484511473991778,0,0
+TG-P9I582TKB,3,unexplained weight loss with systemic symptoms with fever,3,0.9506113386353146,0.9319986572251288,0,0
+TG-ZE8B8YFNE,3,"hot swollen joint septic arthritis query, for 2 days",3,0.5178551173076102,0.23026233979308197,1,0
+TG-MZ9MI0IN3,3,"distal radius fracture, worsening with movement",3,0.4215740505326726,0.16822694178767672,1,0
+TG-3QSXNZID8,3,"blunt abdominal trauma stable vitals, no prior history of this",3,0.9239120262850467,0.8907499392905246,0,0
+TG-WMJU60PJX,3,sudden visual blurring,3,0.8969032323330269,0.8601046884008998,0,0
+TG-QZKN6MSDX,3,red painful eye with vomiting,4,0.4571042937345655,0.08127811603627372,1,1
+TG-YWXSOP51U,3,"wound infection localised, onset today",3,0.7369672185075383,0.5549626646915327,0,0
+TG-COY2I205J,3,"erythema migrans tick bite, intermittent",3,0.9146012387091019,0.8720055217418488,0,0
+TG-9ZTX5S0O0,3,conjunctival haemorrhage with rigors,3,0.916044422630911,0.8845305290344534,0,0
+TG-LBJCUJIPU,3,"dysuria with systemic features, intermittent",4,0.47461156795393616,0.259142533965099,1,1
+TG-YQUYU121K,3,"closed ankle fracture, since yesterday",3,0.8630948185613128,0.8006453953457833,0,0
+TG-MTWALCOSC,3,"palpitations with near-syncope, for 2 days",4,0.49576755711766746,0.13679976036524605,1,1
+TG-N63ALIHZX,3,pyelonephritis with systemic features，worsening over hours,3,0.9288978164240185,0.8996278462895457,0,0
+TG-PE31Z7RJR,3,"scalp laceration actively bleeding, for 2 days",3,0.8321235931111705,0.7291738798980365,0,0
+TG-T4DO199SU,3,"hypoglycaemia resolved, intermittent",3,0.6707285849557686,0.4671765282286193,0,0
+TG-ZMRBL1S9J,3,"deep dog bite wound, constant",3,0.9595344046373895,0.9432148422568594,0,0
+TG-Q2ZK0GAYD,3,pleuritic chest pain with associated nausea,3,0.665935154356315,0.4730904579390912,0,0
+TG-SZUT03FT3,3,deep dog bite wound，worsening over hours,3,0.8811544669502198,0.8379750747676085,0,0
+TG-NC9LM7Z0N,3,"foreign body sensation, worsening with movement",3,0.8015260633793877,0.7092526370617986,0,0
+TG-522JJVRCW,3,"fever with unknown source >39°C, worsening with movement",3,0.742310163155148,0.6492241268641743,0,0
+TG-81Y2TTX91,3,substance intoxication，worsening over hours,3,0.7982512835346723,0.6800813549655095,0,0
+TG-CCG9QS4AI,3,substance intoxication，worsening over hours,3,0.7795862070905856,0.659616027485155,0,0
+TG-Y3120PTVW,3,"sudden visual blurring, for 2 days",3,0.93609718166014,0.9090286366198645,0,0
+TG-Z7A1ML2AG,3,"appendicitis clinically suspected, since yesterday",3,0.551147221486946,0.29135044575775204,0,0
+TG-EFKOS3342,3,"community pneumonia moderate, since yesterday",3,0.7658071714306389,0.6483569224479997,0,0
+TG-24SQN547B,3,"new-onset jaundice, worsening with movement",3,0.6872359609322751,0.5376298298359456,0,0
+TG-2XC36ROJ5,3,"scalp laceration actively bleeding, onset today",3,0.8427994232974574,0.7461494776342609,0,0
+TG-KTR4LI679,3,otitis media with complications with rigors,3,0.8070149225597659,0.7224738406266297,0,0
+TG-T275MI2ZC,3,fever with unknown source >39°C in known patient,3,0.6853143305096544,0.5490828821796335,0,0
+TG-N09MSJT96,3,"pyelonephritis with fever, since yesterday",3,0.8877389795877033,0.8306403109270977,0,0
+TG-MXE2NPKCK,3,"otitis media with complications, constant",3,0.7598313528703043,0.6671921731423647,0,0
+TG-TQ2US46M6,3,acute psychiatric decompensation,3,0.7412693301451343,0.5861220694288851,0,0
+TG-K60UB1UF9,3,"fall with injury unclear, onset today",3,0.6003088015969722,0.4151463410278039,0,0
+TG-XZL1BGZLY,3,chest tightness with dyspnoea with rigors,3,0.9322854550925459,0.9062879247718351,0,0
+TG-4YBNVFQ32,3,"acute anxiety with functional impairment, since yesterday",2,0.5270757737262571,0.28742599603817487,1,0
+TG-AG96G58G7,3,"allergic rash moderate, no prior history of this",3,0.7940221562763602,0.6847106473286043,0,0
+TG-XPLE5CNO9,3,"foreign body throat, since yesterday",3,0.84975494431144,0.7714660050803801,0,0
+TG-VVJNOIMIN,3,"chest tightness with dyspnoea, constant",3,0.9584899467308742,0.9414966578438849,0,0
+TG-KZP7SCRNX,3,acute stress reaction with associated nausea,3,0.4827290694873202,0.23789945158754786,1,0
+TG-AXLUA91HS,3,hypoglycaemia resolved with vomiting,3,0.7323294330034297,0.605052142553339,0,0
+TG-HWBSFE6U7,3,scalp laceration actively bleeding with vomiting,3,0.8980724649050066,0.8530056120054337,0,0
+TG-QK9CGPEAS,3,suspected dengue fever，worsening over hours,3,0.9484778140855606,0.9259410778987922,0,0
+TG-TRP4G1SJ8,3,hyperglycaemia with symptoms，worsening over hours,3,0.8532757666713706,0.7839021443130522,0,0
+TG-IR39CQCAT,3,exertional chest pain with rigors,3,0.9160992539819409,0.8739157488882168,0,0
+TG-TQWAW4GQB,3,moderate pancreatitis stable with vomiting,3,0.6804000063776295,0.5015919372277144,0,0
+TG-UX0I8QSQP,3,new onset atrial fibrillation，worsening over hours,3,0.8894062528985863,0.8482220426596956,0,0
+TG-DCBL650IG,3,conjunctival haemorrhage with fever,3,0.9237647718601312,0.8937930971121328,0,0
+TG-5OAT2WJ2A,3,"allergic rash moderate, intermittent",3,0.9155698590642384,0.8819484230268673,0,0
+TG-KV0GIKD71,3,community pneumonia moderate with diaphoresis,3,0.9217848509894867,0.8896291213624243,0,0
+TG-OGAEM7BV2,3,"appendicitis clinically suspected, for 2 days",3,0.9435849348993255,0.9245361783302384,0,0
+TG-67QDCRIH2,3,"knee injury unable to weight bear, constant",3,0.8175868353619296,0.7390576863457607,0,0
+TG-2XDUURFK0,3,new onset atrial fibrillation with vomiting,3,0.9145313950499911,0.8818850319835639,0,0
+TG-NR7XGX9AB,3,spreading wound infection with vomiting,3,0.7669978064323819,0.6173592215737564,0,0
+TG-J38884GBM,3,"haematuria significant, onset today",3,0.7973719980447839,0.700819568508494,0,0
+TG-PELR9R20M,3,"new productive cough with night sweats, since yesterday",3,0.8049720141865492,0.7107135056563845,0,0
+TG-OPPRVZZQG,3,"acute stress reaction, constant",3,0.794296862987963,0.69717038296481,0,0
+TG-HYSUTZ1Y4,3,"erythema migrans tick bite, for 2 days",3,0.9588392658434948,0.9416732814791932,0,0
+TG-WS20VQJ9Y,3,red painful eye with fever,3,0.7430656088634265,0.5644612754839617,0,0
+TG-G52NMLSWN,3,foreign body sensation with fever,3,0.812666734106974,0.7197532927279472,0,0
+TG-6RCW1XYUJ,3,"acute anxiety with functional impairment, constant",3,0.5790402809290388,0.3826493930536642,0,0
+TG-1JJ8NTS7Z,3,coffee-ground vomiting with diaphoresis,3,0.8835142233298936,0.8271766235111436,0,0
+TG-ST7TUM4EQ,3,"moderate facial trauma, no prior history of this",3,0.9356228243028462,0.9046442231801957,0,0
+TG-EBCH2T9L7,3,"suspected rib fracture, intermittent",3,0.9318028552841546,0.9031176332551771,0,0
+TG-CUAZJHVVG,3,dyspnoea on exertion,3,0.8941285947464238,0.8393970788125046,0,0
+TG-Y94TJP88W,3,acute anxiety with functional impairment with fever,2,0.6051252853470903,0.42797541251436017,0,0
+TG-VXGZ7ZTZ7,3,"erythema migrans tick bite, since yesterday",3,0.9445728928556,0.9217662937441312,0,0
+TG-3YZDA85UT,3,moderate abdominal pain with diaphoresis,3,0.7149204556531792,0.5151486340450689,0,0
+TG-9GUGZSYOI,3,"acute vertigo with vomiting, onset today",3,0.3567450774971616,0.03423820980706366,1,0
+TG-0D6VEN2KA,3,palpitations with near-syncope with vomiting,4,0.6148936955167423,0.42620918307178046,0,1
+TG-CD179GKQ7,3,thyroid-related symptoms with associated nausea,3,0.8170592717944749,0.7497910428325616,0,0
+TG-BNTKO5LTN,3,new onset atrial fibrillation in known patient,3,0.8829265953238594,0.8281678392006141,0,0
+TG-Y45281G6S,3,blunt abdominal trauma stable vitals with vomiting,3,0.7550855446522796,0.6110725881551591,0,0
+TG-1MFOY9K5U,3,moderate asthma exacerbation in known patient,3,0.8964007952582862,0.8589441680409445,0,0
+TG-9Y7477HG6,3,severe migraine with photophobia with fever,3,0.675841488370478,0.4901759137377613,0,0
+TG-XQPGLP6SX,3,"erythema migrans tick bite, since yesterday",3,0.9400982905472474,0.918509515655798,0,0
+TG-X9VN4Q9G9,3,moderate facial trauma with diaphoresis,3,0.8331054722609273,0.7290560694771527,0,0
+TG-NG65M986D,3,blunt abdominal trauma stable vitals，worsening over hours,3,0.9412097891800727,0.9138095217341613,0,0
+TG-ZE0H6ESIZ,3,severe migraine with photophobia with rigors,3,0.9208223109024752,0.8880701918628946,0,0
+TG-5L04Z5BYO,3,unexplained weight loss with systemic symptoms，worsening over hours,3,0.9190733792104081,0.8842792484930265,0,0
+TG-Q44VRLJLW,3,"transient limb weakness, since yesterday",3,0.875134883899137,0.8243342130240972,0,0
+TG-VJ6OIOMNK,3,"sudden visual blurring, intermittent",3,0.9497649803946858,0.9294653181410357,0,0
+TG-B20FY9996,3,haematuria significant with diaphoresis,3,0.43939134608459,0.15058692814050828,1,0
+TG-CJXJIPCOY,3,moderate low back pain in known patient,4,0.5622762708518662,0.26307673560987227,0,1
+TG-PHQ3TEXDE,3,"pleuritic chest pain, constant",3,0.6322234971277564,0.39282545389513956,0,0
+TG-4ABJH9SVW,3,new facial droop resolved with rigors,3,0.9613270396050946,0.9461127248255973,0,0
+TG-NAEWAUWDS,3,"severe migraine with photophobia, for 2 days",4,0.4725327249400019,0.1322450786655312,1,1
+TG-MXWVKSQFH,3,"hot swollen joint septic arthritis query, no prior history of this",3,0.9000587299290221,0.8642835308752155,0,0
+TG-TZD3GD540,3,general deterioration elderly，worsening over hours,3,0.6842526707311074,0.4534660898921371,0,0
+TG-7EBPO8289,3,"acute psychiatric decompensation, for 2 days",3,0.7696524585514174,0.6672201750537674,0,0
+TG-HPGOX7T8G,3,"moderate facial trauma, intermittent",3,0.9203039464249066,0.8778505662643004,0,0
+TG-6EYYSWID0,3,new productive cough with night sweats with diaphoresis,3,0.7455817011069016,0.6236307168562031,0,0
+TG-ISM052HAF,3,"fall with injury unclear, intermittent",3,0.5486579238673743,0.33448453589124477,1,0
+TG-FT8WB79WL,3,"fever with unknown source >39°C, no prior history of this",3,0.9405274428905156,0.9166918607182439,0,0
+TG-CZR3EQR6X,3,"new onset atrial fibrillation, no prior history of this",3,0.6777793358562275,0.5104775622490388,0,0
+TG-O4CII5TSY,3,pyelonephritis with systemic features in known patient,3,0.9159738684364337,0.8751617884673392,0,0
+TG-5OACHCC4B,3,"exertional chest pain, onset today",3,0.9635725396488637,0.9476475206562179,0,0
+TG-981XFWQXI,3,"coffee-ground vomiting, since yesterday",3,0.8574485012040193,0.7863670236283902,0,0
+TG-XY5V42EFS,3,hot swollen joint septic arthritis query with fever,3,0.7825792123697827,0.7001961355401422,0,0
+TG-W5XCHSNO0,3,"hypoglycaemia resolved, onset today",3,0.7587292368832762,0.6643713126660047,0,0
+TG-O9F8IYVO5,3,deep dog bite wound with associated nausea,3,0.4304969038219863,0.11093719434220112,1,0
+TG-91RXW7H37,3,"community-acquired pneumonia with fever, onset today",3,0.5260842850363598,0.20872779994787327,1,0
+TG-E6R5OUUDR,3,"moderate facial trauma, for 2 days",3,0.8659527954346066,0.7965937570854911,0,0
+TG-TS72WBL75,3,"STI with systemic features, constant",3,0.9611533051337176,0.9463606923403983,0,0
+TG-42OZJEVY3,3,"STI with systemic features, worsening with movement",3,0.8015845652929355,0.6903628238316474,0,0
+TG-X32C57HXI,3,"suspected dengue fever, intermittent",3,0.9578603500454134,0.9409147564470457,0,0
+TG-YEPDEB4J1,3,cellulitis localised with rigors,3,0.6922956299465467,0.5744745759257793,0,0
+TG-EWN5NP4R3,3,"unexplained weight loss with systemic symptoms, no prior history of this",3,0.9408119835098626,0.9180844709120455,0,0
+TG-U3RCFCZDD,3,suspected dengue fever with vomiting,3,0.7248353891701552,0.5963824796253173,0,0
+TG-EZED9G34H,3,suicidal ideation without plan with vomiting,3,0.7630090475820824,0.6237381133549929,0,0
+TG-0ROYAGB6C,3,"conjunctival haemorrhage, since yesterday",3,0.7748389029422753,0.6592749749104976,0,0
+TG-ZDEQIHAF4,3,"hot swollen joint septic arthritis query, onset today",3,0.7850477527502441,0.683135854378863,0,0
+TG-ZM5PQ3SN8,3,"confusion in elderly patient, no prior history of this",3,0.8612430835076774,0.7882326784986728,0,0
+TG-YUZ42VODO,3,"peripheral oedema worsening, intermittent",4,0.5633084238278007,0.37715111474484975,0,1
+TG-M9G6ZTB0B,3,Cushing features query in known patient,3,0.5762081591375426,0.3180390044401815,0,0
+TG-95C9LBMYW,3,"hyperglycaemia with symptoms, onset today",3,0.9185756430255982,0.8795939038120013,0,0
+TG-A82RSN9HO,3,moderate asthma exacerbation with rigors,3,0.9441328721329316,0.9217656402663628,0,0
+TG-OD3UGBOYB,3,"appendicitis clinically suspected, no prior history of this",3,0.808289226701173,0.7230455040998687,0,0
+TG-2CDALOU4X,3,suicidal ideation without plan,3,0.9337767190542154,0.9069299218388165,0,0
+TG-TF8EP0ONZ,3,corneal abrasion,3,0.9146795169235554,0.8850348490605624,0,0
+TG-VS20P6YRJ,3,pyelonephritis with fever,3,0.8934757901891269,0.8456982529752507,0,0
+TG-SD7FPQOWU,3,suicidal ideation without plan with vomiting,3,0.930519146641085,0.9037475815904139,0,0
+TG-NWI2ESLPS,3,transient limb weakness with fever,3,0.9530271152230804,0.9310977977116602,0,0
+TG-2PER9V3SV,3,renal colic moderate with associated nausea,3,0.7524694637426382,0.6423794453441882,0,0
+TG-6QFK6MZ9E,3,severe tonsillitis with dysphagia with rigors,3,0.5191787518871628,0.2174721461817808,1,0
+TG-451O5FRZV,3,appendicitis clinically suspected with associated nausea,3,0.9089286181796755,0.8785761364523836,0,0
+TG-1FA0ACRXA,3,"pyelonephritis with fever, since yesterday",3,0.8333640165137496,0.744031579004681,0,0
+TG-IA4692WQM,3,appendicitis clinically suspected with fever,3,0.8693121745250548,0.8112244628425301,0,0
+TG-VVZ5OZR2A,3,foreign body throat with rigors,3,0.88511733043674,0.8447783278517644,0,0
+TG-NOM9RVFPZ,3,haematuria significant,3,0.6530482474073628,0.4351923630828448,0,0
+TG-0TP6PL8CU,3,blunt abdominal trauma stable vitals with rigors,3,0.9319138142543137,0.903824261195834,0,0
+TG-525XSO7RM,3,erythema migrans tick bite in known patient,3,0.9541874875306268,0.9352505431667498,0,0
+TG-6BBR8A3HU,3,dysuria with systemic features with fever,3,0.975093431904007,0.9655249403458577,0,0
+TG-XKM4T5UFR,3,"general deterioration elderly, no prior history of this",3,0.6651035421016837,0.46539797117250525,0,0
+TG-UTN8GLOMZ,3,"erythema migrans tick bite, worsening with movement",2,0.5952656665581643,0.3131738708319523,0,0
+TG-RWU31QUC2,3,"sinusitis severe, onset today",3,0.7543069315349578,0.6447624032417776,0,0
+TG-U9TBTEPPG,3,"dyspnoea on exertion, since yesterday",3,0.70991837917989,0.5578139113191358,0,0
+TG-9MXK0YZX6,3,knee injury unable to weight bear in known patient,3,0.7649190923571347,0.6801276839606808,0,0
+TG-OISECX4TY,3,"corneal abrasion, intermittent",3,0.8725916436058747,0.809957424123578,0,0
+TG-64PZ9C7BE,3,"appendicitis clinically suspected, intermittent",3,0.576808333817877,0.2631205242823754,0,0
+TG-7S3DSYK97,3,"new facial droop resolved, since yesterday",3,0.5720667718999792,0.27909690056869857,0,0
+TG-ARO39RZKX,3,pyelonephritis with fever with associated nausea,3,0.881894525274533,0.8387937038167363,0,0
+TG-YC8WDH1BR,3,"new-onset jaundice, worsening with movement",3,0.9386462964145115,0.9133936539254449,0,0
+TG-J5R91ZTKS,3,dyspnoea on exertion with fever,3,0.9464714205621675,0.922203556655254,0,0
+TG-5RPRXXXUB,3,spreading wound infection with fever,3,0.9038558068703929,0.8664643103050268,0,0
+TG-D3AT309IQ,3,"pyelonephritis with systemic features, for 2 days",3,0.8806227954740437,0.8316642837984062,0,0
+TG-KPNEP6BVC,3,"dyspnoea on exertion, since yesterday",3,0.6979351230348071,0.5552216876429932,0,0
+TG-VBDV2W077,3,"substance intoxication, since yesterday",3,0.3662003421796202,0.009162074538788922,1,0
+TG-L50ECD0X6,3,"haematuria significant, intermittent",3,0.9335789305094138,0.9073357171742065,0,0
+TG-SXN2CHH0A,3,dysuria with systemic features with associated nausea,3,0.5972764087318209,0.37853302411232437,0,0
+TG-TR2CDUYED,3,"exertional chest pain, no prior history of this",3,0.7271572397243437,0.6341581811183387,0,0
+TG-E8FYL13HA,3,"dehydration moderate, for 2 days",3,0.6642993918685888,0.43332643794061276,0,0
+TG-GPV6NYVA5,3,"new facial droop resolved, no prior history of this",3,0.8915758262992598,0.8377515845683813,0,0
+TG-ZQRO8GJZV,3,wound infection localised，worsening over hours,3,0.8397660912014943,0.74135192719275,0,0
+TG-WQN2B8Z0S,3,"red painful eye, constant",3,0.575460297721108,0.3146587396411019,0,0
+TG-LZN76G7QZ,3,Cushing features query with rigors,3,0.9006304074035341,0.8575087741207977,0,0
+TG-JZT5VUXA1,3,"transient limb weakness, onset today",3,0.9695868828775263,0.9571725329347852,0,0
+TG-BXGOU21QB,3,unexplained weight loss with systemic symptoms with rigors,3,0.9539237829503434,0.933608794725845,0,0
+TG-DH01L8CIB,3,"hypoglycaemia resolved, for 2 days",3,0.5505265291157253,0.2496314743856014,0,0
+TG-AXZAQ47LE,3,"otitis media with complications, intermittent",3,0.8133025620845407,0.720856319643332,0,0
+TG-SYAY131TS,3,exertional chest pain with vomiting,3,0.9158970908661708,0.873867303136433,0,0
+TG-462501IUY,3,"scalp laceration actively bleeding, constant",3,0.8099660534293468,0.7033726092886972,0,0
+TG-6XLWMSVM9,3,Cushing features query,3,0.9542268827692783,0.936034990029264,0,0
+TG-6LK6023IL,3,renal colic moderate with associated nausea,3,0.822269987649803,0.7472623629588079,0,0
+TG-H0PVXNSUD,3,"deep dog bite wound, worsening with movement",3,0.6276037329132353,0.4316764040929272,0,0
+TG-P4T8K83FG,3,hypoglycaemia resolved with vomiting,3,0.9160008669574046,0.871704937161377,0,0
+TG-EVM37OFCA,3,acute psychiatric decompensation，worsening over hours,3,0.5866744078887625,0.3899832800635768,0,0
+TG-DEZQNU8O9,3,"cellulitis localised, constant",3,0.49598138880445475,0.1518090818839158,1,0
+TG-K3RI4TYWG,3,"foreign body throat, onset today",3,0.9367404444746605,0.9040014503847185,0,0
+TG-B9436JYTJ,3,severe migraine with photophobia,3,0.8802531545313491,0.817663399942671,0,0
+TG-D1C2CLEPN,3,"allergic rash moderate, since yesterday",3,0.8261161044932758,0.7411874636343581,0,0
+TG-BQ2GHIWCV,3,moderate asthma exacerbation with vomiting,3,0.9296893832004058,0.8958247193945412,0,0
+TG-0L0B30ADN,4,"insect bite local reaction, for 2 days",4,0.7392521632729121,0.6075501059899033,0,0
+TG-VU8COQTZI,4,"tonsillitis, since yesterday",4,0.5037055827142274,0.26064819602647754,1,0
+TG-1DEUD8NYD,4,moderate headache in known patient,4,0.8631874601194376,0.8147849611440567,0,0
+TG-UBDTG02PU,4,conjunctivitis in known patient,4,0.8387784816588642,0.7644987540503562,0,0
+TG-6L2NEEG81,4,"mild contact dermatitis, since yesterday",4,0.9354258959601668,0.8994969395018957,0,0
+TG-0O4SZ6L1S,4,mild eye irritation with vomiting,4,0.8653265823877273,0.7810961526714012,0,0
+TG-VZDA43OTU,4,blood pressure check，worsening over hours,4,0.9160176284103795,0.8703363989958195,0,0
+TG-6SL9XR1CL,4,"stable palpitations, onset today",4,0.4228336371305925,0.0018595500841050439,1,0
+TG-D3MFDZ9QQ,4,"scrotal pain mild, since yesterday",4,0.8030742147019068,0.6603744857267437,0,0
+TG-BTTFIDI7A,4,"blood pressure check, no prior history of this",4,0.846957742802828,0.7642301125177603,0,0
+TG-06QAQHS3S,4,"mild confusion now resolved, for 2 days",4,0.7904108265820187,0.6356022727073227,0,0
+TG-ZKS5OT4O3,4,"muscle strain, onset today",4,0.4979462959868432,0.17062579227748054,1,0
+TG-YIEXAISPE,4,"mild wheeze controlled, for 2 days",4,0.850674251198342,0.7456658884524535,0,0
+TG-14BCT2FQ5,4,"moderate headache, worsening with movement",4,0.6462770667497664,0.47303957659814244,0,0
+TG-BZB8KE98D,4,mild contact dermatitis in known patient,4,0.6510689214169373,0.3791413352641362,0,0
+TG-C7Z4G3SY9,4,stable palpitations with diaphoresis,4,0.6276037908910579,0.4029804236681268,0,0
+TG-JN7PEXR9G,4,mild hypoglycaemia resolved with associated nausea,4,0.6240204336653111,0.4758481811474017,0,0
+TG-90B35R3V7,4,uncomplicated UTI symptoms in known patient,4,0.6691053878554233,0.4349221122715853,0,0
+TG-TZL7DDCCU,4,non-bloody diarrhoea，worsening over hours,4,0.7291652851396542,0.6038399600862145,0,0
+TG-69IVTDB05,4,"superficial laceration, since yesterday",4,0.8847756256163595,0.8329768159593315,0,0
+TG-AA6ZAUM8B,4,moderate headache with fever,4,0.5687367797112343,0.3588382224084793,0,0
+TG-NSCINHBBN,4,"routine check elderly, onset today",5,0.5279776992234428,0.19788516427217384,1,1
+TG-Z98SHO4F6,4,insect sting local reaction with vomiting,4,0.8632113535885829,0.7876382310066267,0,0
+TG-3KPMUOZD0,4,chronic anxiety flare with fever,4,0.9186195202714306,0.8779563825828828,0,0
+TG-DRYLYM8VE,4,"ear pain, no prior history of this",4,0.6638251062855962,0.4923540404723218,0,0
+TG-TKQXDU1BD,4,"bruising after ground-level fall, no prior history of this",4,0.8371434393513583,0.7664576041965131,0,0
+TG-2USK0TNH8,4,"depressive episode assessment, constant",4,0.5891009157180611,0.39943060025369925,0,0
+TG-Z98TKMGFH,4,alcohol withdrawal mild with vomiting,4,0.9187233492381002,0.8715913579072837,0,0
+TG-ONDP5RLRP,4,mild eye irritation with diaphoresis,4,0.6190452657373935,0.3073143635848938,0,0
+TG-EQ23H19BI,4,"routine check elderly, constant",4,0.9020123545411748,0.8644609896049764,0,0
+TG-EQN5OY5CL,4,low-grade fever with rigors,4,0.41174450847551813,0.12167609700051313,1,0
+TG-J2UZE8GZ3,4,mild photophobia with associated nausea,4,0.5548660404993965,0.28046688724658997,0,0
+TG-NF1B1D86R,4,"hand paraesthesia, since yesterday",3,0.512919497244845,0.2937396589526873,1,0
+TG-FYA9WCJBX,4,general unwell feeling,4,0.9129897639861655,0.8758424330593035,0,0
+TG-DDCLHOBIB,4,thyroid medication review with vomiting,4,0.5796566999445095,0.35553011669684087,0,0
+TG-QMW89EUU8,4,ingrown toenail infected with vomiting,4,0.9068425122875929,0.8619362705150498,0,0
+TG-S8VC5DG5V,4,"insect sting local reaction, onset today",4,0.8852565841293356,0.8252933454787332,0,0
+TG-AQHIETB5N,4,contact lens problem with vomiting,4,0.7712130672377667,0.6807229857084367,0,0
+TG-W2GX0KW9C,4,blood pressure check in known patient,4,0.9039773806338506,0.8641387492592584,0,0
+TG-9QCRTRYGZ,4,ear pain with vomiting,4,0.7687818790792561,0.6514853078175457,0,0
+TG-FEM7A5YWC,4,mild chest discomfort stable in known patient,4,0.5214927689450451,0.3411086825456743,1,0
+TG-7SQV2325H,4,"constipation five days, onset today",4,0.9027685211311278,0.8617629538519549,0,0
+TG-2HAKUI0F8,4,known migraine recurrence with fever,4,0.45321067773760987,0.05968297209611173,1,0
+TG-W2EXB6O7N,4,"conjunctivitis, constant",4,0.8277467526438008,0.7147648388532454,0,0
+TG-LL6BN2W8O,4,"mild confusion now resolved, for 2 days",4,0.8313682122853631,0.7159986587036457,0,0
+TG-FILPJQHHM,4,nausea and vomiting without blood with fever,4,0.5307739549868407,0.187266079214904,1,0
+TG-NTREFC4L0,4,general unwell feeling，worsening over hours,4,0.7901690163445884,0.6865817856918409,0,0
+TG-IM5BION28,4,"mild epistaxis controlled, since yesterday",4,0.4629465134283854,0.057362854083971626,1,0
+TG-RJHLP9NX4,4,blocked ear with rigors,4,0.40589000185828134,0.10260891818064066,1,0
+TG-5KIQ7VUJW,4,"minor facial laceration, worsening with movement",4,0.8068147741507444,0.7147812630567215,0,0
+TG-OI6U4A3L3,4,"blood pressure check, onset today",4,0.8393049325280787,0.7641281412311883,0,0
+TG-B6EN5WVBF,4,"mild abdominal cramping, no prior history of this",4,0.8582555345413226,0.7802627491278245,0,0
+TG-06INFRJH6,4,mild hypoglycaemia resolved with associated nausea,3,0.5750266593407609,0.3211373539450248,0,0
+TG-MV0TG1WQT,4,panic attack now resolved with fever,4,0.6099255327860811,0.3864224807128028,0,0
+TG-9XI6HXWEZ,4,"thyroid medication review, constant",5,0.8575614708328793,0.7920824660953816,0,1
+TG-LFSY6RAAK,4,"mild gastroenteritis, no prior history of this",4,0.8267003575644911,0.7235628380919901,0,0
+TG-NTQQH091K,4,uncomplicated UTI with fever with diaphoresis,4,0.850816136929845,0.7979278293915252,0,0
+TG-MWJJ00EG2,4,"insomnia severe, intermittent",3,0.3056506022550658,0.05961004608921949,1,0
+TG-QU3A4G5G6,4,"mild dehydration, intermittent",4,0.809597090341558,0.6790293961962997,0,0
+TG-TFP2RBV8O,4,"mild gastroenteritis, worsening with movement",5,0.5457813858681104,0.20101236448606902,1,1
+TG-TMYEVE4H3,4,lateral ankle sprain with associated nausea,3,0.4941102011415713,0.192273257919219,1,0
+TG-VEUCJ8PSV,4,"dyspepsia worsening, intermittent",4,0.43894394766602096,0.2145646641981762,1,0
+TG-ABVV2B2ZF,4,conjunctivitis in known patient,4,0.8953511446196519,0.8558882678024917,0,0
+TG-7BBDZ5EXR,4,lateral ankle sprain with diaphoresis,4,0.4771802108788471,0.21248791551922908,1,0
+TG-AP2PQIEKY,4,weight change concern,4,0.4263001134223103,0.038086219767908325,1,0
+TG-SJNIWAY8H,4,mild abdominal cramping with fever,4,0.8786901670569979,0.8016986776558669,0,0
+TG-XAIF33Y5K,4,"moderate headache, constant",4,0.5454778984583334,0.36700680144077047,1,0
+TG-OI9JYHIRB,4,panic attack now resolved with associated nausea,4,0.852805521776226,0.7870680653597145,0,0
+TG-SSQNQD11U,4,chronic anxiety flare with fever,4,0.9084445754360657,0.8658633700084819,0,0
+TG-TEVZPZUPJ,4,small infected wound with vomiting,4,0.32237014297707706,0.06311913527944829,1,0
+TG-YS3N2ZI34,4,"mild low back pain, onset today",4,0.9199779306367548,0.8774777517905835,0,0
+TG-I8U1101OR,4,blocked ear with diaphoresis,4,0.500305715587938,0.2427771778101112,1,0
+TG-LQV4KZ4D4,4,known migraine recurrence in known patient,4,0.5387947184331139,0.266731596069725,1,0
+TG-1107BBJ4I,4,non-bloody diarrhoea,4,0.39772063457134343,0.1252525953476657,1,0
+TG-CPGM0O5ZN,4,ear pain with fever,4,0.7626361082756823,0.6372603445985476,0,0
+TG-4GILXKCY8,4,small infected wound，worsening over hours,4,0.40416408174911617,0.10060053956544057,1,0
+TG-BKE2H4OXR,4,one week cough with rigors,4,0.44676076206205195,0.17201513857187323,1,0
+TG-PRVI0JHCM,4,known migraine recurrence with vomiting,4,0.6173355206688113,0.46459000625425695,0,0
+TG-0E58L5NJW,4,"minor chest wall pain, intermittent",4,0.8924604803154242,0.8441792807744327,0,0
+TG-C7XM7TKE0,4,"sore throat moderate, since yesterday",4,0.4350517033890759,0.09614636780722224,1,0
+TG-Q8YYDUILX,4,"mild hypoglycaemia resolved, worsening with movement",4,0.6345271753649054,0.46743493649757506,0,0
+TG-6JBXPXAWG,4,"bruising after ground-level fall, intermittent",4,0.919738666646081,0.8752695725791939,0,0
+TG-4MB66LQFU,4,"mild wheeze controlled, worsening with movement",4,0.8993779834153293,0.8435539657817902,0,0
+TG-UQJK60NYL,4,social admission query,5,0.5994199962189849,0.3177794685314554,0,1
+TG-DCU9Q1CTF,4,tonsillitis with diaphoresis,4,0.47812447530626884,0.26796963836299004,1,0
+TG-WOC7IWZQV,4,depressive episode assessment with diaphoresis,4,0.8183610823883973,0.7608082938472319,0,0
+TG-1GRADCXN7,4,"lateral ankle sprain, for 2 days",3,0.5771168056901187,0.3008791088342242,0,0
+TG-YO4V2J2VY,4,tonsillitis,4,0.6661566317950539,0.48653750137883145,0,0
+TG-ZZOFFRHM4,4,"contact lens problem, worsening with movement",4,0.8553439474874109,0.808469807801372,0,0
+TG-TNA76K0N4,4,upper respiratory tract infection with diaphoresis,4,0.8923429500284258,0.842979445449018,0,0
+TG-T7UMXDOOE,4,"mild abdominal cramping, no prior history of this",4,0.7673918559372077,0.612853057287001,0,0
+TG-0JCVPDA9Q,4,mild confusion now resolved with vomiting,4,0.88944994880883,0.8192967028117806,0,0
+TG-IHNHRAYLE,4,mild low back pain with vomiting,4,0.9140849145281498,0.8731973387047003,0,0
+TG-55QVUZJNA,4,"conjunctivitis, intermittent",4,0.7871747782702561,0.6310679786317313,0,0
+TG-B152TZW7B,4,"eyelid swelling, for 2 days",4,0.6043244887620749,0.40304189264090684,0,0
+TG-EO96FGL24,4,chronic anxiety flare with vomiting,4,0.9364469428275809,0.9101885132868831,0,0
+TG-NQ9JIH1FD,4,"constipation five days, onset today",4,0.8203906508447666,0.7234940436788424,0,0
+TG-38Z3K5CTY,4,depressive episode assessment with diaphoresis,4,0.8526080030701243,0.7978368102200342,0,0
+TG-MIJ6CQMM1,4,"nasal congestion and runny nose, no prior history of this",4,0.8077141124331112,0.7176424476069331,0,0
+TG-RW1TMOE2B,4,"chronic anxiety flare, onset today",4,0.8852092476161945,0.8354429195386576,0,0
+TG-NBGV5C6PO,4,vaginal bleeding light，worsening over hours,4,0.40988973468376805,0.11531811560066196,1,0
+TG-8R414D9WH,4,"chronic anxiety flare, since yesterday",4,0.8002600380410395,0.6634886473602144,0,0
+TG-VH5I9H3H2,4,"scrotal pain mild, intermittent",4,0.7688546719984432,0.5883325627234988,0,0
+TG-MT8B69IVG,4,mild dehydration with rigors,4,0.7721482569632022,0.6451019819471571,0,0
+TG-PQYUDPUUQ,4,scrotal pain mild，worsening over hours,4,0.756458750634272,0.566852193067622,0,0
+TG-CDZ53WRRR,4,"insect bite local reaction, since yesterday",4,0.9035247083323872,0.8603164143292947,0,0
+TG-ZLQ9W6ERA,4,"ingrown toenail infected, since yesterday",4,0.7524353996573946,0.5879672666188529,0,0
+TG-241MMOAR7,4,"superficial laceration, constant",4,0.8532131666615982,0.8026283409716202,0,0
+TG-Y7CJ00RO3,4,"panic attack now resolved, since yesterday",4,0.5399943387177099,0.2832009299460614,1,0
+TG-XR0K8DE60,4,moderate headache with vomiting,3,0.5249849961237024,0.2742121909171323,1,0
+TG-3MW76DDRI,4,mild hypoglycaemia resolved with diaphoresis,4,0.7612289654417976,0.6567239735736373,0,0
+TG-Y06B4QFSE,4,"upper respiratory tract infection, for 2 days",4,0.565978039439415,0.2746453381233435,0,0
+TG-1S95XHXI5,4,social admission query with associated nausea,5,0.5463719099750002,0.2904022685942169,1,1
+TG-N2QK4C3KV,4,fatigue,4,0.9595893041816375,0.9448422006120921,0,0
+TG-TG19G2JSV,4,"superficial laceration, for 2 days",4,0.8730473683023359,0.8183799367360199,0,0
+TG-PCZZNYX7Q,4,"insect sting local reaction, intermittent",4,0.8105608722453246,0.7122011271444841,0,0
+TG-1WSTX9N36,4,diabetes management question with associated nausea,4,0.5209751637699387,0.2449711008009261,1,0
+TG-1MBT4I608,4,sore throat moderate,4,0.9427538090912204,0.921054685247036,0,0
+TG-068VB68S7,4,"fatigue, constant",4,0.7364000452077423,0.6323762902725261,0,0
+TG-ACNELHSL8,4,mild dyspnoea with fever,4,0.6513231043350745,0.4006866966148397,0,0
+TG-UQU158U4D,4,"non-bloody diarrhoea, constant",4,0.439654685024348,0.20860768818702363,1,0
+TG-NOTE60H1B,4,"nasal congestion and runny nose, onset today",4,0.6509462688573018,0.40383059992974896,0,0
+TG-GLL2JB62B,4,"uncomplicated UTI with fever, onset today",4,0.8781499007823121,0.8062679705530674,0,0
+TG-GRVJJJ3VU,4,"uncomplicated UTI with fever, intermittent",4,0.8260468188931491,0.7563735348544729,0,0
+TG-JGOY6D71Z,4,minor head bump no LOC with vomiting,4,0.7325011894522988,0.5612576272149112,0,0
+TG-CMV8BRCWQ,4,mild dyspnoea with vomiting,4,0.8239300735890128,0.6969600627186301,0,0
+TG-6FOQ84C2B,4,"bruised knee after fall, no prior history of this",4,0.8008981550744861,0.6866281748907866,0,0
+TG-1A7J0548H,4,"panic attack now resolved, no prior history of this",4,0.5567603193342238,0.2864574774559365,0,0
+TG-XXTD9KNXD,4,"fatigue, since yesterday",4,0.5365261442696765,0.3090156093264023,1,0
+TG-77CU54TLA,4,"insect bite local reaction, constant",4,0.7976873286249986,0.6934698612126946,0,0
+TG-GUK4T4QKX,4,ingrown toenail infected with fever,4,0.9116304170436041,0.8732395486157527,0,0
+TG-82G9D0R4I,4,mild abdominal cramping,4,0.8468434332174369,0.740634381190878,0,0
+TG-Y3M7Q9NBE,4,insomnia severe in known patient,4,0.6806241922002066,0.5815775445736399,0,0
+TG-HCJYJ9DMG,4,"mild dehydration, intermittent",5,0.507091219038477,0.07552323135399353,1,1
+TG-3Y1WQIPLY,4,"mild eye irritation, constant",4,0.8693545754424485,0.7842740628465678,0,0
+TG-13074P8RI,4,"constipation five days, for 2 days",4,0.8232374100917712,0.766370732952561,0,0
+TG-0VW2YB388,4,shoulder pain chronic flare with vomiting,4,0.8225372872955481,0.7114089338856969,0,0
+TG-SNVDPUG4W,4,conjunctivitis，worsening over hours,4,0.7431462860043588,0.6213281798516421,0,0
+TG-QOKX7ZN5Z,4,"moderate headache, onset today",4,0.4091704696605199,0.07879558607088671,1,0
+TG-38FINA7GL,4,mild contact dermatitis,4,0.9438081681134923,0.9151731778721206,0,0
+TG-E56QNUTBX,4,"mild abdominal cramping, constant",4,0.9456305342079415,0.921902108386914,0,0
+TG-LF293HTOB,4,"superficial laceration, constant",4,0.7959685581495676,0.7269492367914107,0,0
+TG-GWJS1KJIA,4,tonsillitis with vomiting,4,0.49475748233417266,0.2766694927888186,1,0
+TG-W1L4TQ4I0,4,small infected wound with rigors,3,0.7541831713483526,0.6540259590903186,0,0
+TG-54L0Q683R,4,ingrown toenail infected in known patient,4,0.9310996684911083,0.9075413289193404,0,0
+TG-X252NJJ8A,4,"muscle strain, no prior history of this",4,0.8823169628525301,0.8238143754824494,0,0
+TG-2762R1V4H,4,"known AF stable follow-up, onset today",5,0.46928992570529665,0.015354797815432863,1,1
+TG-NOK4ULGJ8,4,low-grade fever in known patient,4,0.4948806266832666,0.16968647045735846,1,0
+TG-Q3U35W6EO,4,"thyroid medication review, since yesterday",4,0.40340158141126664,0.15243880735131,1,0
+TG-PPAVNZHTH,4,"weight change concern, for 2 days",4,0.5655415520121093,0.3329890341597864,0,0
+TG-A6BC40ZI4,4,positional dizziness with vomiting,3,0.35276691690456613,0.015059469632048572,1,0
+TG-223UL215H,4,uncomplicated UTI symptoms with diaphoresis,4,0.629571022775785,0.4253437342392637,0,0
+TG-ZAXPNII3O,4,dyspepsia worsening with fever,4,0.47148619240417333,0.17957313742236586,1,0
+TG-W1PW7B6OE,4,ingrown toenail infected with vomiting,4,0.8836066461133169,0.8381743412237931,0,0
+TG-W6R71DG07,4,one week cough with fever,4,0.7336055077484411,0.6262344521346587,0,0
+TG-HGMLQR6V0,4,"non-bloody diarrhoea, constant",4,0.5173308167904755,0.195865831112011,1,0
+TG-KQ40K01CT,4,mild low back pain with fever,4,0.9278198934043728,0.8949013531888966,0,0
+TG-79WK6A7CC,4,"mild dehydration, worsening with movement",4,0.8214309277722271,0.7388675578698534,0,0
+TG-FO1NIBIWS,4,blood pressure check with fever,4,0.9153849886955383,0.8659538918689134,0,0
+TG-MDL8DG9QO,4,"mild gastroenteritis, no prior history of this",5,0.5294086351739796,0.13357963157187802,1,1
+TG-09FWDIWKK,4,"muscle strain, no prior history of this",4,0.684177434576472,0.5517465020538999,0,0
+TG-D5OMB3437,4,alcohol withdrawal mild with diaphoresis,5,0.5298521985387065,0.14551534489421808,1,1
+TG-HJ57ISQ8A,4,muscle strain with diaphoresis,4,0.4693443191328814,0.1432778888614088,1,0
+TG-9AYDDWYG6,4,bruised knee after fall，worsening over hours,4,0.8639742514157973,0.8155477268140658,0,0
+TG-PIKEBX0IE,4,hand paraesthesia with associated nausea,4,0.506185577695062,0.302927861693203,1,0
+TG-DQ8R6698N,4,"mild dysuria, for 2 days",4,0.8908307936985741,0.8461860562832391,0,0
+TG-4GYFZXLXF,4,"mild dysuria, onset today",4,0.8095098923151407,0.713533943028848,0,0
+TG-VAFLIR96K,4,"minor head bump no LOC, onset today",4,0.9244657914396484,0.8943849472642801,0,0
+TG-6B3YTILZL,4,fatigue with associated nausea,4,0.450973811629334,0.09802763974037287,1,0
+TG-7HLVY9BR1,4,minor facial laceration with fever,4,0.8169173980103451,0.7009928615260945,0,0
+TG-C1S3BTN8Y,4,mild gastroenteritis,4,0.9303158181537717,0.8920096918158662,0,0
+TG-C04WOJRPE,4,"scrotal pain mild, since yesterday",4,0.921375654516846,0.8756231597818702,0,0
+TG-73EG6CTT8,4,mild gastroenteritis,4,0.9356849371636159,0.9013588929943672,0,0
+TG-ACHMJE116,4,"minor chest wall pain, worsening with movement",4,0.7851048147675608,0.67199217906,0,0
+TG-N1Z2DXVCA,4,"mild dyspnoea, since yesterday",4,0.7184112078593305,0.5244718860101905,0,0
+TG-JE8SA773F,4,panic attack now resolved with associated nausea,4,0.7620340342282308,0.6554554035081545,0,0
+TG-3SDBTZXE7,4,"mild eye irritation, worsening with movement",4,0.5978930795102312,0.30609496663520314,0,0
+TG-QWQVCM0VW,4,social admission query，worsening over hours,4,0.8783609934715615,0.8155661237057357,0,0
+TG-QO4CHKQ3N,4,"mild eye irritation, for 2 days",4,0.8916378144400218,0.8453346729841551,0,0
+TG-961TUGVRI,4,mild epistaxis controlled in known patient,5,0.4807512490941841,0.03758188817489183,1,1
+TG-9Z35NVPVM,4,shoulder pain chronic flare with vomiting,4,0.9098537323195911,0.8768934195789225,0,0
+TG-B321BXE4Y,4,alcohol withdrawal mild，worsening over hours,4,0.6329607174771339,0.47387042415563185,0,0
+TG-6QWZY8Z2D,4,"stable palpitations, intermittent",4,0.3867221727724579,0.004069424486896456,1,0
+TG-QKZ15C6FW,4,diabetes management question,5,0.7371921063403718,0.5400195640771257,0,1
+TG-5JXWHHKS0,4,"blocked ear, no prior history of this",4,0.44439691869816206,0.14592267050092944,1,0
+TG-M8ZGTR3SM,4,"mild wheeze controlled, since yesterday",4,0.8488167115193906,0.7530892523033523,0,0
+TG-UU63VRJZT,4,mild wheeze controlled,4,0.9767649458609052,0.9678374524964708,0,0
+TG-IWC7DMAX3,4,nasal congestion with vomiting,4,0.6601472469331786,0.48902235832380625,0,0
+TG-Y9L07R88I,4,blocked ear in known patient,4,0.7162963310380579,0.5261469670369064,0,0
+TG-HE329U6B1,4,"nasal congestion and runny nose, for 2 days",4,0.8176711250458403,0.7339070809888824,0,0
+TG-C3TXFZVZ5,4,bruising after ground-level fall with rigors,4,0.9316882226304842,0.9030523903266898,0,0
+TG-UV6GUA7W6,4,stable palpitations in known patient,3,0.8011933898786237,0.7075443999347306,0,0
+TG-VL7BVRV65,4,"moderate headache, for 2 days",4,0.726722654944933,0.630635756462897,0,0
+TG-PDZS7SL0T,4,routine check elderly with fever,4,0.7299484830666974,0.6084927872781227,0,0
+TG-9OYOBHNGU,4,weight change concern in known patient,4,0.5087817022003286,0.3023538762466353,1,0
+TG-ZPVL5RD94,4,conjunctivitis with fever,4,0.7590206077150188,0.6114757263270256,0,0
+TG-QDDF2JMDO,4,"chronic anxiety flare, for 2 days",4,0.9469763473338904,0.9289573598981875,0,0
+TG-MEFRVX7PR,4,non-bloody diarrhoea with diaphoresis,4,0.56532742645297,0.3958797837711985,0,0
+TG-8D01F6CYQ,4,"minor facial laceration, no prior history of this",4,0.874482042402881,0.8198035737568851,0,0
+TG-ONM46NVTK,4,"fatigue, for 2 days",4,0.9411739560428524,0.9166627689223567,0,0
+TG-4YU23NVEK,4,"mild confusion now resolved, no prior history of this",4,0.6940535437761133,0.46093070150237725,0,0
+TG-KUEVEC6NV,4,"social admission query, intermittent",4,0.45161401244278326,0.06484838020316702,1,0
+TG-XRP44KWO5,4,"chronic anxiety flare, constant",4,0.8534671330784896,0.7528915308822539,0,0
+TG-ACHBHGG4I,4,blood pressure check with vomiting,4,0.933504515120416,0.901557358754536,0,0
+TG-M6AKBAXBI,4,mild confusion now resolved,4,0.9503078544459866,0.9294067035500684,0,0
+TG-FTXZHWVTF,4,"tonsillitis, intermittent",4,0.9329748448201071,0.9042545263292074,0,0
+TG-J94MDYP73,4,"conjunctivitis, worsening with movement",4,0.8665196988186779,0.8086401585670547,0,0
+TG-LEEGP23LN,4,"mild contact dermatitis, no prior history of this",4,0.9452473246302541,0.9205543224478637,0,0
+TG-L5E97V5OE,4,"one week cough, since yesterday",4,0.40522682447333486,0.10932655449315681,1,0
+TG-PR1D8G2Y7,4,uncomplicated UTI with fever with diaphoresis,4,0.9496436185295575,0.9310663989660368,0,0
+TG-VGCPBRSEN,4,"constipation five days, since yesterday",4,0.7945189497162733,0.7084864880089853,0,0
+TG-MVRYNJ06B,4,general unwell feeling with fever,4,0.8216633722475926,0.7205559453841175,0,0
+TG-RBF20SODX,4,mild dyspnoea with rigors,4,0.6538216757833766,0.46138741010075873,0,0
+TG-U7U1UAUA5,4,"moderate headache, onset today",4,0.5451408268084015,0.31005843378944453,1,0
+TG-J8D44VIR8,4,"known AF stable follow-up, worsening with movement",4,0.7079728889769505,0.56928792994361,0,0
+TG-PHOIGHRA8,4,"conjunctivitis, no prior history of this",4,0.8160003880813241,0.6943139928908824,0,0
+TG-1YKXBO9B7,4,chronic anxiety flare,4,0.8486972525377927,0.739210034810995,0,0
+TG-JAS6PI26W,4,genital discharge with fever,4,0.6961712303865164,0.5995476069564654,0,0
+TG-4M9BGAG7S,4,minor head bump no LOC with fever,4,0.7543814063274823,0.6471556439542377,0,0
+TG-5TXO6W12L,4,social admission query,4,0.47541644581663695,0.1737019931457398,1,0
+TG-APKJJ3EP0,4,known AF stable follow-up with fever,4,0.9467765276199586,0.9279913684263417,0,0
+TG-UDUFGU9T6,4,"vaginal bleeding light, onset today",4,0.7610482685427964,0.6385475538431176,0,0
+TG-9CKTJD1KT,4,"bruised knee after fall, no prior history of this",4,0.7583352838038652,0.6298802795978459,0,0
+TG-X6HA0SKQ9,4,ingrown toenail infected with associated nausea,4,0.8733541611449861,0.8287296577112802,0,0
+TG-DOU9ZUDE8,4,"constipation five days, no prior history of this",4,0.7323973980215336,0.6372476713878946,0,0
+TG-U6R8RNXH7,4,minor skin rash with vomiting,5,0.7412151580866577,0.5424378671895216,0,1
+TG-F3W21ZGSA,4,conjunctivitis with diaphoresis,4,0.95892116872302,0.9452796787862152,0,0
+TG-NDJAEK3XD,4,"scrotal pain mild, since yesterday",4,0.7582553279516526,0.5759032938379168,0,0
+TG-SDG4J11MA,4,"hand paraesthesia, for 2 days",4,0.5609505275852819,0.303207330498947,0,0
+TG-G82FW1W2T,4,one week cough,4,0.9413087617641059,0.9181552777497592,0,0
+TG-PUR3KMODL,4,"mild low back pain, no prior history of this",4,0.931818577256403,0.9038175818176364,0,0
+TG-HYXP09U01,4,scrotal pain mild，worsening over hours,4,0.8891915588616012,0.8339441039912431,0,0
+TG-566D4QHGT,4,mild abdominal cramping with vomiting,4,0.9462579938529455,0.9284474648613855,0,0
+TG-5AYJH5TKC,4,"bruised knee after fall, no prior history of this",4,0.856157827661391,0.7892622761794634,0,0
+TG-L3R6LB5VH,4,"ingrown toenail infected, worsening with movement",4,0.8989439768840345,0.8671747116969079,0,0
+TG-IQ2FNYAMV,4,blood glucose monitoring with fever,4,0.8386039572008275,0.7663899421784663,0,0
+TG-BV0RQBGJZ,4,"conjunctivitis, onset today",4,0.8674836126488233,0.8091374587471465,0,0
+TG-C76KVQFCA,4,"bruising after ground-level fall, worsening with movement",4,0.8674552765955426,0.8095249582977466,0,0
+TG-1WC9772FB,4,diabetes management question with rigors,5,0.735915138390536,0.5528782327967579,0,1
+TG-ZBN6ZQEGI,4,non-bloody diarrhoea with fever,4,0.4373308701249898,0.09365870995227465,1,0
+TG-I4VM848C7,4,known AF stable follow-up with rigors,4,0.4972751938417734,0.24410047255304657,1,0
+TG-H8HIL402G,4,"mild wheeze controlled, since yesterday",4,0.8442318077517834,0.7441017520760332,0,0
+TG-PIFHNRTJS,4,"minor facial laceration, onset today",4,0.8044280203240601,0.6667540610943814,0,0
+TG-G6VZSK225,4,"upper respiratory tract infection, worsening with movement",4,0.6622938862121468,0.5243517409219904,0,0
+TG-0KHO2ZRCQ,4,"general unwell feeling, for 2 days",4,0.8683875794595599,0.8237078452060538,0,0
+TG-7MRR6DQ3Z,4,"sore throat moderate, for 2 days",4,0.5869246066141482,0.413876344754195,0,0
+TG-C4PVQUXO6,4,shoulder pain chronic flare，worsening over hours,4,0.8901746040803983,0.8418651396738116,0,0
+TG-1J65Q6S9N,4,non-bloody diarrhoea with diaphoresis,4,0.6417408964592318,0.4393033431403196,0,0
+TG-NZUJSE6QH,4,nasal congestion and runny nose with vomiting,4,0.7446870355833507,0.6359654593465532,0,0
+TG-JPWI9VA5N,4,"conjunctivitis, constant",4,0.7398785151348228,0.5784170553793557,0,0
+TG-N9K9DJM10,4,diabetes management question with fever,4,0.9133053243876045,0.8657193173899811,0,0
+TG-G6KDIJ2UV,4,genital discharge，worsening over hours,4,0.8296420254297429,0.763742413692981,0,0
+TG-MDISGFUUZ,4,"minor head bump no LOC, intermittent",4,0.8690665592616033,0.7932308558591611,0,0
+TG-83U3DNVHU,4,"tonsillitis, since yesterday",3,0.4278588373384167,0.1234775937230978,1,0
+TG-21B2E0MW4,4,"ingrown toenail infected, onset today",4,0.9064750793472505,0.8533329794926343,0,0
+TG-QJZTKRPLF,4,known AF stable follow-up with diaphoresis,4,0.9166118687948407,0.8856688617162445,0,0
+TG-9DHYVLZFR,4,"mild low back pain, constant",4,0.9051438035817407,0.848703718803791,0,0
+TG-PH74JN9A0,4,"mild photophobia, worsening with movement",4,0.7697299212202422,0.6633418499263384,0,0
+TG-AQ18IINHK,4,superficial laceration with associated nausea,4,0.5601152813158663,0.3690047068120766,0,0
+TG-ZSIEFYXVJ,4,"thyroid medication review, intermittent",5,0.4981909058131906,0.09739044770666211,1,1
+TG-WX7A1AA27,4,"conjunctivitis, for 2 days",4,0.9550192175441332,0.9369171299152785,0,0
+TG-ABN73ZW6A,4,blood pressure check,4,0.9298124227624249,0.8918408446421772,0,0
+TG-QNCA3RAYC,4,"mild contact dermatitis, for 2 days",4,0.9421831837974365,0.9110754921133805,0,0
+TG-2P5XBX7LY,4,"mild low back pain, no prior history of this",4,0.9050182167858819,0.8643365181673017,0,0
+TG-6LMJSIEAJ,4,"routine check elderly, no prior history of this",4,0.4840765693442139,0.16234018028630076,1,0
+TG-NO0QAQRRM,4,general unwell feeling with vomiting,4,0.9047446792936095,0.8734161603529945,0,0
+TG-PXC0055SU,4,"depressive episode assessment, worsening with movement",3,0.3920619578665947,0.11516213733955744,1,0
+TG-CIJ3AFEC4,4,"muscle strain, since yesterday",4,0.475147291649479,0.25732424129733833,1,0
+TG-4J8Z2WRMV,4,scrotal pain mild in known patient,4,0.7337237660102477,0.5120877996412811,0,0
+TG-E9IKOJ3C4,4,"mild contact dermatitis, constant",4,0.9133574372562647,0.8595935965904914,0,0
+TG-XOA31HBC6,4,"minor facial laceration, onset today",4,0.8583241835581957,0.7707564258190994,0,0
+TG-LGFCOIZZT,4,"stable palpitations, constant",3,0.7179432065517486,0.5567974859863946,0,0
+TG-H8R1I1MO2,4,muscle strain with associated nausea,4,0.8257257657464278,0.7657259827851103,0,0
+TG-THURYO0KW,4,"mild dysuria, constant",4,0.8039527868734492,0.679925896038644,0,0
+TG-3IES9PXIM,4,minor chest wall pain,4,0.9435916645689828,0.9209395160154991,0,0
+TG-VIPW4R6B2,4,"mild confusion now resolved, worsening with movement",4,0.8988679327160544,0.8528721178912932,0,0
+TG-A2G26X1IS,4,nausea and vomiting without blood with diaphoresis,4,0.6652529001936531,0.47458170190474896,0,0
+TG-1DU9S9D0Q,4,"mild hypoglycaemia resolved, intermittent",4,0.8963994843826961,0.8452900268675846,0,0
+TG-BYP5C7JOO,4,"superficial laceration, since yesterday",4,0.6680779551898445,0.45963464521645786,0,0
+TG-8ZNVCWELI,4,"sore throat moderate, for 2 days",4,0.9189152196759736,0.8854454988657287,0,0
+TG-T0LUO8QI4,4,contact lens problem,4,0.9155629091292954,0.8733378497726808,0,0
+TG-ZUX53QRXK,4,"upper respiratory tract infection, constant",4,0.7976606577958356,0.7050769065862064,0,0
+TG-UH5IG80Q7,4,minor facial laceration,4,0.9264209575512034,0.8810914192848727,0,0
+TG-P3UX1F8RJ,4,"mild wheeze controlled, onset today",4,0.9329823670064026,0.8981083892011779,0,0
+TG-W1TE4B6JM,4,sore throat moderate,4,0.6045799787255219,0.39463774155797915,0,0
+TG-7D9XQK3RZ,4,"contact lens problem, since yesterday",4,0.6253154928050056,0.45612974615590174,0,0
+TG-ZFAHLBUYR,4,"uncomplicated UTI symptoms, onset today",4,0.8837974413773512,0.8281035994731901,0,0
+TG-VBQGI869D,4,"bruising after ground-level fall, no prior history of this",4,0.8057669391431074,0.7320914995562264,0,0
+TG-DJHB6B8JH,5,suture removal request,5,0.9510973164779847,0.9235293118968967,0,0
+TG-E2CJEDENR,5,chronic headache review in known patient,5,0.9504469641515886,0.9222908507499038,0,0
+TG-CKJUYJRXE,5,memory complaint mild，worsening over hours,5,0.8558993193609264,0.761976200142526,0,0
+TG-P009SBMIY,5,mild urinary symptoms,5,0.665675255873204,0.41924426771274237,0,0
+TG-L9M6FJKB4,5,"mild sore throat, intermittent",4,0.8849528101691051,0.8100989745946523,0,0
+TG-LC31CU7NQ,5,medication side effect question with fever,5,0.80496436065823,0.6686200106775841,0,0
+TG-CPRUT2X3D,5,administrative query with diaphoresis,5,0.8308711969757903,0.7209444606525169,0,0
+TG-H5H4WCST9,5,"IBS follow-up, constant",5,0.882614831898977,0.8116894392539276,0,0
+TG-1554HH5D0,5,"activity advice, no prior history of this",5,0.6693922572945148,0.49795866436612124,0,0
+TG-C91BZCMOC,5,"glasses prescription question, intermittent",5,0.8998844247988848,0.837163058725312,0,0
+TG-YAHUWRISP,5,medical certificate request with diaphoresis,5,0.920393576718909,0.8776729974424418,0,0
+TG-6R7U4E99V,5,"medical certificate request, no prior history of this",5,0.8575807350854288,0.7835962697918033,0,0
+TG-P20V1Y55K,5,"non-urgent review, constant",5,0.9332616589244085,0.8944478034563771,0,0
+TG-W7HUDB1TN,5,mild residual dizziness with associated nausea,5,0.924125807248168,0.8833932362084256,0,0
+TG-VU3GG3K9O,5,glasses prescription question,5,0.9803834867061035,0.9718415235166102,0,0
+TG-CW3Y180N1,5,acne advice，worsening over hours,5,0.9265772703902082,0.8894337206583344,0,0
+TG-JR8GRE3XV,5,"medication adjustment query, for 2 days",5,0.8586174041635216,0.7777558742420446,0,0
+TG-KZRN53K1A,5,"activity advice, intermittent",5,0.9497099627027484,0.9258327225089464,0,0
+TG-EE1QHED38,5,routine BP monitoring,5,0.8202462682515151,0.7062606883857658,0,0
+TG-PAP9XXTZZ,5,mild itchy eyes with rigors,4,0.6681575508937055,0.40435194343028047,0,0
+TG-G14SWGYJ0,5,"mild itchy eyes, constant",5,0.6476149217051642,0.3604752538770532,0,0
+TG-LC5L5LZ87,5,cardiology paperwork with rigors,4,0.3378246679271873,0.0814146728885215,1,0
+TG-U5MJ1U4Y8,5,"suture removal request, no prior history of this",5,0.9085710760277135,0.8596038855522294,0,0
+TG-AFV8GVS75,5,glasses prescription question with associated nausea,5,0.9692584674050876,0.9559237440776619,0,0
+TG-Q0TQA8KUG,5,"splinter removal, since yesterday",5,0.7897584745618599,0.7060628050605335,0,0
+TG-HIXVY2BM3,5,contraception advice with fever,5,0.8541905323366109,0.7675397627513564,0,0
+TG-MMLU2N2R4,5,"mild low mood, onset today",5,0.8274146165692451,0.7017267244625524,0,0
+TG-OZIEBVMDA,5,mild bloating with associated nausea,5,0.7937069507523645,0.6556042786439055,0,0
+TG-O0ZNOZ8UK,5,dietary advice diabetic with fever,5,0.9581148441456289,0.9401941335484244,0,0
+TG-KZHMSRHQ8,5,physiotherapy referral question，worsening over hours,5,0.8239969146101256,0.7260889502275547,0,0
+TG-LE94WBIUM,5,routine STI screening，worsening over hours,4,0.5148459739799207,0.17412526999912592,1,0
+TG-O9JUVS1YQ,5,counselling referral in known patient,5,0.8739880803744863,0.8021193833329988,0,0
+TG-CDRHATVQV,5,"memory complaint mild, no prior history of this",5,0.9103414708303768,0.861458426807603,0,0
+TG-7F3OJLJIO,5,mild low mood in known patient,5,0.9478130819969307,0.9186455299495809,0,0
+TG-VN9ITVODQ,5,eye drop prescription query with diaphoresis,5,0.9552913232062005,0.9354533413054615,0,0
+TG-U4YVVEQDP,5,mild dry skin with associated nausea,5,0.8941460587911985,0.8250921258092169,0,0
+TG-8XUQJIJOO,5,"splinter removal, worsening with movement",5,0.9272453753801793,0.8943293243161328,0,0
+TG-CIALD72X2,5,"medication side effect question, for 2 days",5,0.9065802427069619,0.8510182382997923,0,0
+TG-LS58YM5EG,5,chronic headache review with associated nausea,5,0.9261614438674329,0.8831278564527745,0,0
+TG-53JCQMNOE,5,"runny nose mild, for 2 days",5,0.5340052376032605,0.14033286479478418,1,0
+TG-73E9Z71RN,5,mild sore throat with vomiting,4,0.8219563268873382,0.6893927674382803,0,0
+TG-2L1OLA84Q,5,ECG result inquiry in known patient,5,0.570803651126372,0.26280542770902476,0,0
+TG-O1RRSL1WS,5,"eye drop prescription query, intermittent",5,0.9493173625260183,0.924606439747671,0,0
+TG-P68X73XTL,5,"ear wax removal, onset today",5,0.878276876518576,0.8051335087313466,0,0
+TG-Y2PDY0RW1,5,contraception advice in known patient,5,0.9699780773496577,0.9574160754356525,0,0
+TG-WJ5BT36MQ,5,counselling referral in known patient,5,0.7186914574797734,0.5285287363370101,0,0
+TG-3HJL20XBP,5,"non-specific skin rash afebrile, no prior history of this",5,0.7947210317715975,0.6744266059859578,0,0
+TG-QHH6DQO6J,5,"antihypertensive refill request, no prior history of this",5,0.7815254966783686,0.6760897591212579,0,0
+TG-IJAXV57LR,5,post-exposure advice with fever,5,0.9621557440063876,0.9456955208307,0,0
+TG-48ZICY11D,5,mild itchy eyes with associated nausea,5,0.9503466020451556,0.9238611574619755,0,0
+TG-5Z7K5AH0D,5,medical certificate request with rigors,5,0.853556460852003,0.7667538750569813,0,0
+TG-K8Q9QZDFC,5,"mild low mood, intermittent",5,0.9611049314265099,0.9401100509261063,0,0
+TG-ZA3SMRAWE,5,"splinter removal, onset today",5,0.8921663485378346,0.8329169524961237,0,0
+TG-I1DAU8VMR,5,splinter removal with associated nausea,5,0.9213505347993972,0.8816931256108164,0,0
+TG-B4J5ZX85X,5,mild residual dizziness with associated nausea,5,0.9154055124828767,0.866169313151325,0,0
+TG-BF8YKX39O,5,"mild dry skin, worsening with movement",5,0.840834829397598,0.7288003411957665,0,0
+TG-4ASG2T6T2,5,"mild nausea resolved, constant",5,0.8383640792337625,0.7245102229412964,0,0
+TG-VA10Z97PV,5,chronic cough review,5,0.8595860057012726,0.7642550202861157,0,0
+TG-3G6CS10WC,5,"throat irritation, no prior history of this",4,0.794597378973519,0.7249971091795531,0,0
+TG-MC4NGHXTG,5,"viral URTI mild, since yesterday",5,0.7253774690245015,0.5574765739896863,0,0
+TG-16F7DJW0F,5,"inhaler technique question, worsening with movement",5,0.9266071862120318,0.8931065592420551,0,0
+TG-OERCS8E7U,5,"acne advice, worsening with movement",5,0.9129049879615342,0.8685705688825929,0,0
+TG-0WK1RTR87,5,"skin tag removal request, no prior history of this",5,0.9139248552708403,0.87147229047895,0,0
+TG-ETMUZBTHW,5,"routine BP monitoring, since yesterday",5,0.7567594966510982,0.6221521033424187,0,0
+TG-HY2AB5H2S,5,medication side effect question,5,0.965726564841256,0.9486675335766694,0,0
+TG-CRT50TQOI,5,"physiotherapy referral question, for 2 days",5,0.8550771213347937,0.76857007800244,0,0
+TG-PRSYAL71E,5,"seasonal allergy symptoms, no prior history of this",5,0.6018053363212522,0.4136664460402241,0,0
+TG-H8QA12EZP,5,"eye drop prescription query, constant",5,0.9371603453954435,0.9056183401955338,0,0
+TG-YGA2ZLLQV,5,non-urgent review with rigors,5,0.9689545266610315,0.9555185357018136,0,0
+TG-FWY4CQIKN,5,mild urinary symptoms with diaphoresis,5,0.8851345665455712,0.826546933583561,0,0
+TG-JLL9CNYZ3,5,mild low mood with diaphoresis,5,0.8856154374637227,0.806039935968431,0,0
+TG-80EYMK3BI,5,chronic headache review,5,0.9617884123089475,0.9417334632794461,0,0
+TG-MR9PJX8MT,5,counselling referral with diaphoresis,5,0.8351759206162152,0.7673748510479179,0,0
+TG-4H5UT02BO,5,endocrine referral query with rigors,5,0.8772990810837185,0.8070911760621831,0,0
+TG-4DPPZRL3P,5,sleep hygiene advice with vomiting,5,0.9642446311446711,0.9492192597310886,0,0
+TG-EKC3TGN06,5,"medication adjustment query, constant",5,0.8617573260063925,0.7847058670745131,0,0
+TG-D2AW4T9CF,5,"chronic headache review, no prior history of this",5,0.8530086981909105,0.755657063715194,0,0
+TG-K8YL2K0B2,5,"mild sore throat, no prior history of this",4,0.8423058366767884,0.740844011311969,0,0
+TG-QPUSD06HU,5,medical certificate request with fever,5,0.9051801722461637,0.854965203321907,0,0
+TG-6I4LF2V2Z,5,diabetes review with fever,5,0.9424202298873087,0.9112012374782479,0,0
+TG-IWWZJWW4V,5,"memory complaint mild, for 2 days",5,0.9716668144080676,0.9587177630791421,0,0
+TG-HMUKPBV53,5,eye drop prescription query with vomiting,5,0.9230771632998376,0.884034580620945,0,0
+TG-DAM0DYXQK,5,non-urgent review,5,0.9022556327347938,0.8450354794457718,0,0
+TG-BTCYSJVIE,5,non-specific skin rash afebrile in known patient,5,0.4886799771441326,0.08592679444712342,1,0
+TG-27SC33J3N,5,"dietary advice request, onset today",5,0.9625639887086067,0.9436831608549353,0,0
+TG-TI4528TOC,5,"seasonal allergy symptoms, intermittent",5,0.7279687596709928,0.5909373775449713,0,0
+TG-RY3BI50R8,5,"inhaler technique question, worsening with movement",5,0.9024203996935807,0.8529349091040411,0,0
+TG-XDQ5FK972,5,"minor abrasion, worsening with movement",5,0.8781499016875786,0.8245585936630623,0,0
+TG-T9W9BH8WW,5,diabetes review，worsening over hours,5,0.8885387036740184,0.8317121489915136,0,0
+TG-LTL0MZJE0,5,"chronic headache review, for 2 days",5,0.7195553522968955,0.49963983685335484,0,0
+TG-RVSECLZIJ,5,mild nausea resolved with fever,5,0.5410756981225325,0.16619539738424594,1,0
+TG-3BD04O9YD,5,"medication side effect question, constant",5,0.9721566773631801,0.9593306770430733,0,0
+TG-SAE8E4D6L,5,administrative query in known patient,5,0.8219949594902686,0.7080948511435179,0,0
+TG-AZ24RUOR0,5,"minor abrasion, since yesterday",4,0.6177999862256089,0.4425828557622927,0,0
+TG-21WVATKSO,5,counselling referral with vomiting,5,0.7964843290211021,0.6612855293913857,0,0
+TG-6LX41A2AM,5,"medication side effect question, since yesterday",5,0.949103815277101,0.9210917337975228,0,0
+TG-BXXMTZM1E,5,"physiotherapy referral question, constant",5,0.9404808502808915,0.9092887368482958,0,0
+TG-76JWBCZQ7,5,mild low mood with fever,5,0.8037915675058724,0.6634269221288973,0,0
+TG-X0RQUX1HJ,5,"mild nausea resolved, constant",5,0.9420573493099166,0.9080610626424555,0,0
+TG-965PTVNUL,5,"antihypertensive refill request, intermittent",5,0.9492327777441779,0.9247916077626739,0,0
+TG-VTK9UFAK3,5,"minor joint ache, worsening with movement",5,0.5301205865553725,0.19409246075130382,1,0
+TG-KL4KXU6FZ,5,throat irritation with vomiting,4,0.7450970874777099,0.6431026831394927,0,0
+TG-1Y813TNX5,5,dietary advice diabetic with vomiting,5,0.8767392935650731,0.7997933354119836,0,0
+TG-IC4OX48BN,5,diabetes review with vomiting,5,0.884159160179826,0.8257328159270343,0,0
+TG-PP7RHU0EX,5,memory complaint mild，worsening over hours,5,0.9503296827586744,0.926067704938759,0,0
+TG-FFAW8MTY2,5,minor sunburn with associated nausea,5,0.7039991833650591,0.49172982507512397,0,0
+TG-2ENNF5U3C,5,"non-specific skin rash afebrile, constant",5,0.9642354628304188,0.9471362536985957,0,0
+TG-GURAE4MFL,5,"IBS follow-up, onset today",5,0.4508662300049551,0.00665580863648868,1,0
+TG-0URODKFBR,5,skin tag removal request with diaphoresis,5,0.9803613718369598,0.9716320393092515,0,0
+TG-ZXMYP5BUX,5,"mild itchy eyes, intermittent",5,0.5575015332740075,0.1810550711705598,0,0
+TG-AXLG3X1PU,5,minor sunburn in known patient,5,0.5820482598418677,0.2259556221540851,0,0
+TG-HCEJIV3RA,5,"endocrine referral query, constant",5,0.9517379890282633,0.9311168236888636,0,0
+TG-XZ9UUAMU9,5,"ECG result inquiry, intermittent",5,0.7398571294305087,0.6107375413033753,0,0
+TG-QAAKG1L9D,5,physiotherapy referral question with rigors,5,0.9434606936558362,0.9152416307294495,0,0
+TG-ICUZZRNMC,5,"non-specific skin rash afebrile, intermittent",5,0.7496640671675748,0.5818545295151186,0,0
+TG-42SUI44U9,5,skin tag removal request in known patient,5,0.9774143955960951,0.9669040302864358,0,0
+TG-FY2OOBQT6,5,"eye drop prescription query, onset today",5,0.9497012582848041,0.9247208373756811,0,0
+TG-92NYPZ83Z,5,administrative query with diaphoresis,5,0.7249862434318575,0.534301127743473,0,0
+TG-WHS5UMIVE,5,"routine BP monitoring, no prior history of this",5,0.6276388690944379,0.4045857083171319,0,0
+TG-N85IWJ78G,5,mild low mood,5,0.9470011668867717,0.9165559596868802,0,0
+TG-M22A0LWFU,5,mild itchy eyes with fever,5,0.6194356144978057,0.3019649147351441,0,0
+TG-AUYLO7DRZ,5,"runny nose mild, worsening with movement",5,0.924647081673851,0.8814396401532569,0,0
+TG-YA79EQXQD,5,memory complaint mild with rigors,5,0.9169683133125462,0.8699968436827591,0,0
+TG-QHOPMBFJ8,5,chronic headache review with vomiting,5,0.954647785856451,0.9295830256971402,0,0
+TG-NGRZ9U4ZD,5,mild residual dizziness with fever,5,0.49557607654049,0.059270691917410134,1,0
+TG-G8BVLY1JV,5,ECG result inquiry with vomiting,4,0.4373970835478579,0.1884857788813547,1,0
+TG-KUXG84MEM,5,"suture removal request, since yesterday",5,0.9692266231450193,0.9547249335507432,0,0
+TG-X17KCK53F,5,medication adjustment query，worsening over hours,5,0.8297102179611826,0.7265772300884766,0,0
+TG-ZZX4LF4SQ,5,"IBS follow-up, worsening with movement",5,0.755355342995082,0.6078203543845047,0,0
+TG-7DO56IYBJ,5,chronic headache review，worsening over hours,5,0.8622120212143374,0.7674958463865663,0,0
+TG-6UF1WFZCW,5,"travel prophylaxis question, constant",5,0.8670101044664639,0.7891865807369067,0,0
+TG-8AK3U842U,5,seasonal allergy symptoms,5,0.6800818953219246,0.5479548153406746,0,0
+TG-3E96B88QL,5,memory complaint mild with fever,5,0.9434317243209631,0.9126923540859935,0,0
+TG-563R80HC1,5,"ear wax removal, for 2 days",5,0.8455786344378496,0.7410423355530723,0,0
+TG-66P4DHPOY,5,memory complaint mild in known patient,5,0.9790170161569665,0.9699332500722658,0,0
+TG-PCNDQQAE4,5,mild urinary symptoms with vomiting,5,0.8026254820712279,0.6896217147781741,0,0
+TG-9USN92DZU,5,general health question with diaphoresis,5,0.4696245756792615,0.022266542155979285,1,0
+TG-Y4J7WKCSI,5,"viral URTI mild, no prior history of this",5,0.5133554936097878,0.1350715325617597,1,0
+TG-V8QZRW3EB,5,UTI repeat prescription with diaphoresis,5,0.6457220182416026,0.4297466448518869,0,0
+TG-HI3ALM1X0,5,"mental health medication review, since yesterday",5,0.6483491616330485,0.46176684431908666,0,0
+TG-KDAEZG5WR,5,"medical certificate request, constant",5,0.8758163966725031,0.805476371730348,0,0
+TG-64OCW2SHR,5,medication adjustment query with associated nausea,5,0.9301910853139082,0.8950935083265529,0,0

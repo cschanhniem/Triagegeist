@@ -1,0 +1,13 @@
+{
+  "quadratic_weighted_kappa": 0.9993522050680366,
+  "linear_weighted_kappa": 0.9987730902659225,
+  "macro_f1": 0.9976474580850375,
+  "weighted_f1": 0.9985993156090944,
+  "accuracy": 0.9986,
+  "adjacent_accuracy": 1.0,
+  "urgent_recall": 1.0,
+  "urgent_precision": 1.0,
+  "undertriage_rate": 0.0004,
+  "overtriage_rate": 0.001,
+  "mean_absolute_error": 0.0014
+}
